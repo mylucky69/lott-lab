@@ -59070,7 +59070,62 @@
   "draw": 4731,
   "sources": [
    "lotteryguru",
-   "national-lottery"
+   "national-lottery",
+   "lotteryextreme"
+  ],
+  "jackpot": 6000000.0
+ },
+ {
+  "game": "saturday",
+  "draw": 4733,
+  "date": "2026-11-28",
+  "main": [
+   8,
+   14,
+   24,
+   28,
+   33,
+   42
+  ],
+  "supp": [
+   7,
+   39
+  ],
+  "dividends": [
+   {
+    "div": 1,
+    "winners": 3,
+    "amount": 1967052.15
+   },
+   {
+    "div": 2,
+    "winners": 59,
+    "amount": 9591.25
+   },
+   {
+    "div": 3,
+    "winners": 969,
+    "amount": 884.0
+   },
+   {
+    "div": 4,
+    "winners": 49448,
+    "amount": 25.7
+   },
+   {
+    "div": 5,
+    "winners": 129519,
+    "amount": 15.35
+   },
+   {
+    "div": 6,
+    "winners": 700288,
+    "amount": 9.6
+   }
+  ],
+  "sources": [
+   "lotteryextreme",
+   "lotteryguru"
   ],
   "jackpot": 6000000.0
  }
