@@ -46049,5 +46049,66 @@
    "lotteryguru"
   ],
   "jackpot": 15000000.0
+ },
+ {
+  "game": "oz",
+  "draw": 1711,
+  "date": "2026-12-01",
+  "main": [
+   7,
+   16,
+   26,
+   27,
+   30,
+   32,
+   39
+  ],
+  "supp": [
+   15,
+   22,
+   24
+  ],
+  "dividends": [
+   {
+    "div": 1,
+    "winners": 0,
+    "amount": 0.0
+   },
+   {
+    "div": 2,
+    "winners": 4,
+    "amount": 35834.2
+   },
+   {
+    "div": 3,
+    "winners": 35,
+    "amount": 4839.95
+   },
+   {
+    "div": 4,
+    "winners": 337,
+    "amount": 386.65
+   },
+   {
+    "div": 5,
+    "winners": 1944,
+    "amount": 53.6
+   },
+   {
+    "div": 6,
+    "winners": 48611,
+    "amount": 26.55
+   },
+   {
+    "div": 7,
+    "winners": 132761,
+    "amount": 15.6
+   }
+  ],
+  "sources": [
+   "national-lottery",
+   "lotteryguru"
+  ],
+  "jackpot": 4000000.0
  }
 ]
