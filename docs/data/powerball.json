@@ -70,9 +70,9 @@
   "fetch_ok": true,
   "error": null,
   "changed": false,
-  "checked_at": "2026-12-02T06:58+11:00",
+  "checked_at": "2026-12-03T03:17+11:00",
   "new_draws": [],
-  "last_ok": "2026-12-02T06:58+11:00",
+  "last_ok": "2026-12-03T03:17+11:00",
   "history_years": 30
  },
  "config": {
@@ -97,12 +97,12 @@
   "play": true,
   "play_reason": "Jackpot $150 triệu ≥ $50 triệu",
   "min_jackpot": 50000000.0,
-  "status": "preview",
+  "status": "locked",
   "strategy": "balanced",
   "strategy_label": "Phủ đều + tránh bộ số phổ biến (khuyến nghị)",
   "based_on": 1593,
   "generated_at": "2026-11-27T01:02:13+11:00",
-  "locked_at": null,
+  "locked_at": "2026-12-03T03:17:35+11:00",
   "lines": [
    {
     "main": [
@@ -467,7 +467,7 @@
   "prize_stats": {
    "p_any": 0.5078,
    "p_recoup": 0.0534,
-   "mean_return": 14.9073
+   "mean_return": 14.9689
   },
   "simulation_random": {
    "draws": 20000,
