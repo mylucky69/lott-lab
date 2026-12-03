@@ -52690,5 +52690,74 @@
    "lotteryguru"
   ],
   "jackpot": 100000000.0
+ },
+ {
+  "game": "powerball",
+  "draw": 1594,
+  "date": "2026-12-03",
+  "main": [
+   1,
+   2,
+   5,
+   8,
+   10,
+   21,
+   33
+  ],
+  "supp": [
+   15
+  ],
+  "dividends": [
+   {
+    "div": 1,
+    "winners": 2,
+    "amount": 75000000.0
+   },
+   {
+    "div": 2,
+    "winners": 11,
+    "amount": 262799.0
+   },
+   {
+    "div": 3,
+    "winners": 297,
+    "amount": 12038.55
+   },
+   {
+    "div": 4,
+    "winners": 5402,
+    "amount": 577.4
+   },
+   {
+    "div": 5,
+    "winners": 10981,
+    "amount": 214.75
+   },
+   {
+    "div": 6,
+    "winners": 161930,
+    "amount": 90.65
+   },
+   {
+    "div": 7,
+    "winners": 211824,
+    "amount": 53.85
+   },
+   {
+    "div": 8,
+    "winners": 1010745,
+    "amount": 24.1
+   },
+   {
+    "div": 9,
+    "winners": 2899217,
+    "amount": 14.45
+   }
+  ],
+  "sources": [
+   "national-lottery",
+   "lotteryguru"
+  ],
+  "jackpot": 150000000.0
  }
 ]
