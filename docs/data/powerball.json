@@ -69,13 +69,10 @@
  "status": {
   "fetch_ok": true,
   "error": null,
-  "changed": true,
-  "checked_at": "2026-12-04T05:19+11:00",
-  "sources_ok": [
-   "lotteryguru"
-  ],
+  "changed": false,
+  "checked_at": "2026-12-04T20:45+11:00",
   "new_draws": [],
-  "last_ok": "2026-12-04T05:19+11:00",
+  "last_ok": "2026-12-04T20:45+11:00",
   "history_years": 30
  },
  "config": {
