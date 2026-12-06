@@ -50,17 +50,11 @@
  },
  "status": {
   "fetch_ok": true,
-  "error": "national-lottery: https://australia.national-lottery.com/saturday-lotto/results-archive-2026: HTTPSConnectionPool(host='australia.national-lottery.com', port=443): Max retries exceeded with url: /saturday-lotto/results-archive-2026 (Caused by ConnectTimeoutError(<HTTPSConnection(host='australia.national-lottery.com', port=443) at 0x796dff65a060>, 'Connection to australia.national-lottery.com timed",
-  "changed": true,
-  "checked_at": "2026-12-06T05:51+11:00",
-  "sources_ok": [
-   "lotteryextreme",
-   "lotteryguru"
-  ],
-  "new_draws": [
-   4735
-  ],
-  "last_ok": "2026-12-06T05:51+11:00",
+  "error": null,
+  "changed": false,
+  "checked_at": "2026-12-06T11:40+11:00",
+  "new_draws": [],
+  "last_ok": "2026-12-06T11:40+11:00",
   "history_years": 41
  },
  "config": {
