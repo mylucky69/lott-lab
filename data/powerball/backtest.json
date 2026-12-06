@@ -4,64 +4,64 @@
    "label": "Phủ đều + tránh bộ số phổ biến (khuyến nghị)",
    "draws": 150,
    "lines": 7500,
-   "mean_match": 1.4018666666666666,
+   "mean_match": 1.4008,
    "divisions": {
+    "4": 1,
     "5": 1,
-    "6": 7,
-    "7": 12,
-    "8": 35,
-    "9": 126
+    "6": 6,
+    "7": 7,
+    "8": 43,
+    "9": 122
    },
-   "prize_lines": 181,
-   "prize_total": 3673.4,
-   "p_value": 0.4158030452548844
+   "prize_lines": 180,
+   "prize_total": 4003.95,
+   "p_value": 0.4615901897531424
   },
   "hot": {
    "label": "Ưu tiên số ra nhiều trong 30 kỳ gần nhất",
    "draws": 150,
    "lines": 7500,
-   "mean_match": 1.4018666666666666,
+   "mean_match": 1.3982666666666668,
    "divisions": {
-    "6": 10,
-    "7": 5,
-    "8": 55,
-    "9": 122
+    "6": 4,
+    "7": 8,
+    "8": 46,
+    "9": 113
    },
-   "prize_lines": 192,
-   "prize_total": 3789.15,
-   "p_value": 0.09582839950523193
+   "prize_lines": 171,
+   "prize_total": 3171.35,
+   "p_value": 0.9690905257900279
   },
   "cold": {
    "label": "Ưu tiên số lâu chưa ra / ra ít",
    "draws": 150,
    "lines": 7500,
-   "mean_match": 1.3965333333333334,
+   "mean_match": 1.4018666666666666,
    "divisions": {
-    "4": 1,
     "5": 1,
-    "6": 3,
-    "7": 5,
-    "8": 35,
-    "9": 118
+    "6": 5,
+    "7": 3,
+    "8": 31,
+    "9": 127
    },
-   "prize_lines": 163,
-   "prize_total": 3608.35,
-   "p_value": 0.5876564709017099
+   "prize_lines": 167,
+   "prize_total": 3029.55,
+   "p_value": 0.8162591510099658
   },
   "random": {
    "label": "Ngẫu nhiên hoàn toàn (mốc so sánh)",
    "draws": 150,
    "lines": 7500,
-   "mean_match": 1.3876,
+   "mean_match": 1.3866666666666667,
    "divisions": {
     "6": 6,
     "7": 6,
     "8": 44,
-    "9": 137
+    "9": 136
    },
-   "prize_lines": 193,
-   "prize_total": 3433.6,
-   "p_value": 0.08811978999524422
+   "prize_lines": 192,
+   "prize_total": 3421.45,
+   "p_value": 0.09582839950523193
   }
  },
  "theory": {
@@ -80,7 +80,7 @@
   }
  },
  "draws": 150,
- "from": "2024-01-18",
- "to": "2026-11-26",
- "run_at": "2026-11-29T22:25+11:00"
+ "from": "2024-01-25",
+ "to": "2026-12-03",
+ "run_at": "2026-12-06T22:20+11:00"
 }

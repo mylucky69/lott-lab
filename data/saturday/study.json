@@ -2,42 +2,42 @@
  "game": "saturday",
  "price": 0.976,
  "lines": 50,
- "draws_with_jackpot": 100,
+ "draws_with_jackpot": 101,
  "from": "2025-01-04",
- "to": "2026-11-28",
+ "to": "2026-12-05",
  "years_covered": 1.9,
  "thresholds": [
   {
    "threshold": 0,
-   "draws": 100,
+   "draws": 101,
    "share_of_draws": 1.0,
    "realised": {
-    "cost": 4880.0,
-    "won": 1445.65,
-    "net": -3434.35,
-    "prize_lines": 128
+    "cost": 4928.8,
+    "won": 1336.85,
+    "net": -3591.95,
+    "prize_lines": 121
    },
    "expected_per_dollar": 0.463,
    "best_draw_per_dollar": 0.71,
    "simulated": {
     "1": {
-     "p_profit": 0.00535,
-     "median": -1832.2499999999995,
+     "p_profit": 0.005,
+     "median": -1832.5999999999995,
      "spent": 2537.6
     },
     "5": {
-     "p_profit": 0.0169,
-     "median": -9068.024999999998,
+     "p_profit": 0.01595,
+     "median": -9070.624999999998,
      "spent": 12688.0
     },
     "10": {
-     "p_profit": 0.00415,
-     "median": -17868.399999999994,
+     "p_profit": 0.0038,
+     "median": -17861.524999999994,
      "spent": 25376.0
     },
     "30": {
-     "p_profit": 0.00905,
-     "median": -53188.17499999999,
+     "p_profit": 0.009,
+     "median": -53207.174999999974,
      "spent": 76128.0
     }
    }
@@ -45,70 +45,70 @@
   {
    "threshold": 10000000.0,
    "draws": 17,
-   "share_of_draws": 0.17,
+   "share_of_draws": 0.168,
    "realised": {
     "cost": 829.6,
-    "won": 209.6,
-    "net": -620.0,
-    "prize_lines": 19
+    "won": 174.05,
+    "net": -655.55,
+    "prize_lines": 16
    },
    "expected_per_dollar": 0.558,
    "best_draw_per_dollar": 0.71,
    "simulated": {
     "1": {
-     "p_profit": 0.0125,
-     "median": -306.8,
-     "spent": 432.06787999999995
+     "p_profit": 0.01255,
+     "median": -304.29999999999995,
+     "spent": 427.56607999999994
     },
     "5": {
-     "p_profit": 0.0047,
-     "median": -1544.25,
-     "spent": 2153.9880799999996
+     "p_profit": 0.0056,
+     "median": -1529.0249999999996,
+     "spent": 2135.7295599999998
     },
     "10": {
-     "p_profit": 0.0068,
-     "median": -3074.8999999999996,
-     "spent": 4312.07292
+     "p_profit": 0.0072,
+     "median": -3043.425,
+     "spent": 4269.13624
     },
     "30": {
-     "p_profit": 0.01445,
-     "median": -9159.624999999998,
-     "spent": 12936.223639999998
+     "p_profit": 0.01505,
+     "median": -9063.0,
+     "spent": 12807.67468
     }
    }
   },
   {
    "threshold": 20000000.0,
    "draws": 9,
-   "share_of_draws": 0.09,
+   "share_of_draws": 0.089,
    "realised": {
     "cost": 439.2,
-    "won": 105.4,
-    "net": -333.8,
-    "prize_lines": 10
+    "won": 71.95,
+    "net": -367.25,
+    "prize_lines": 7
    },
    "expected_per_dollar": 0.583,
    "best_draw_per_dollar": 0.71,
    "simulated": {
     "1": {
-     "p_profit": 0.0067,
-     "median": -160.84999999999997,
-     "spent": 229.04523999999998
+     "p_profit": 0.00795,
+     "median": -158.45,
+     "spent": 226.49787999999998
     },
     "5": {
-     "p_profit": 0.0147,
-     "median": -819.8,
-     "spent": 1142.28844
+     "p_profit": 0.0155,
+     "median": -811.45,
+     "spent": 1130.9034
     },
     "10": {
      "p_profit": 0.0047,
-     "median": -1638.4499999999998,
-     "spent": 2282.90792
+     "median": -1626.0499999999997,
+     "spent": 2263.9539999999997
     },
     "30": {
-     "p_profit": 0.0122,
-     "median": -4882.65,
-     "spent": 6855.729
+     "p_profit": 0.01055,
+     "median": -4845.525000000001,
+     "spent": 6783.55868
     }
    }
   },
@@ -118,32 +118,32 @@
    "share_of_draws": 0.01,
    "realised": {
     "cost": 48.8,
-    "won": 24.8,
-    "net": -24.0,
-    "prize_lines": 2
+    "won": 9.1,
+    "net": -39.7,
+    "prize_lines": 1
    },
    "expected_per_dollar": 0.534,
    "best_draw_per_dollar": 0.534,
    "simulated": {
     "1": {
-     "p_profit": 0.00545,
+     "p_profit": 0.00495,
      "median": 0.0,
-     "spent": 25.483359999999998
+     "spent": 25.432119999999998
     },
     "5": {
-     "p_profit": 0.0064,
-     "median": -88.5,
-     "spent": 127.38507999999999
+     "p_profit": 0.00765,
+     "median": -86.05,
+     "spent": 125.88448
     },
     "10": {
      "p_profit": 0.0078,
-     "median": -177.0,
-     "spent": 253.28419999999997
+     "median": -176.99999999999997,
+     "spent": 251.15895999999998
     },
     "30": {
-     "p_profit": 0.0194,
-     "median": -547.5999999999999,
-     "spent": 762.2730799999999
+     "p_profit": 0.01925,
+     "median": -540.15,
+     "spent": 753.64524
     }
    }
   },

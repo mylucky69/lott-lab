@@ -1,14 +1,14 @@
 {
  "game": "powerball",
  "price": 1.572,
- "draws": 100,
- "years": 1.9,
+ "draws": 101,
+ "years": 1.92,
  "sales_model": {
-  "a": 14939363.444902489,
-  "b": 1.0122058012121644,
-  "r2": 0.916
+  "a": 13959700.73151198,
+  "b": 1.058019398872237,
+  "r2": 0.935
  },
- "low_div_value_per_line": 0.5228,
+ "low_div_value_per_line": 0.5232,
  "curve": [
   {
    "jackpot": 3000000.0,
@@ -18,241 +18,252 @@
   },
   {
    "jackpot": 5000000.0,
-   "sales": 20000392,
+   "sales": 19249798,
    "per_dollar": 0.355,
    "set_per_dollar": 0.356
   },
   {
    "jackpot": 8000000.0,
-   "sales": 23037010,
-   "per_dollar": 0.367,
-   "set_per_dollar": 0.368
+   "sales": 22423856,
+   "per_dollar": 0.368,
+   "set_per_dollar": 0.369
   },
   {
    "jackpot": 10000000.0,
-   "sales": 25061421,
+   "sales": 24539895,
    "per_dollar": 0.376,
    "set_per_dollar": 0.377
   },
   {
    "jackpot": 15000000.0,
-   "sales": 30122450,
+   "sales": 29829992,
    "per_dollar": 0.396,
    "set_per_dollar": 0.397
   },
   {
    "jackpot": 20000000.0,
-   "sales": 35183479,
+   "sales": 35120089,
    "per_dollar": 0.416,
    "set_per_dollar": 0.417
   },
   {
    "jackpot": 25000000.0,
-   "sales": 40244508,
+   "sales": 40410186,
    "per_dollar": 0.435,
    "set_per_dollar": 0.436
   },
   {
    "jackpot": 30000000.0,
-   "sales": 45305537,
+   "sales": 45700283,
    "per_dollar": 0.453,
    "set_per_dollar": 0.454
   },
   {
    "jackpot": 40000000.0,
-   "sales": 55427595,
-   "per_dollar": 0.488,
-   "set_per_dollar": 0.49
+   "sales": 56280477,
+   "per_dollar": 0.487,
+   "set_per_dollar": 0.488
   },
   {
    "jackpot": 50000000.0,
-   "sales": 65549654,
-   "per_dollar": 0.52,
-   "set_per_dollar": 0.522
+   "sales": 66860671,
+   "per_dollar": 0.519,
+   "set_per_dollar": 0.52
   },
   {
    "jackpot": 60000000.0,
-   "sales": 75671712,
-   "per_dollar": 0.55,
-   "set_per_dollar": 0.552
+   "sales": 77440865,
+   "per_dollar": 0.549,
+   "set_per_dollar": 0.551
   },
   {
    "jackpot": 70000000.0,
-   "sales": 85793770,
-   "per_dollar": 0.577,
-   "set_per_dollar": 0.579
+   "sales": 88021059,
+   "per_dollar": 0.576,
+   "set_per_dollar": 0.578
   },
   {
    "jackpot": 80000000.0,
-   "sales": 95915828,
-   "per_dollar": 0.603,
-   "set_per_dollar": 0.606
+   "sales": 98601253,
+   "per_dollar": 0.601,
+   "set_per_dollar": 0.603
   },
   {
    "jackpot": 100000000.0,
-   "sales": 116159944,
-   "per_dollar": 0.649,
-   "set_per_dollar": 0.652
+   "sales": 119761641,
+   "per_dollar": 0.646,
+   "set_per_dollar": 0.649
   },
   {
    "jackpot": 120000000.0,
-   "sales": 136404060,
-   "per_dollar": 0.689,
-   "set_per_dollar": 0.693
+   "sales": 140922029,
+   "per_dollar": 0.685,
+   "set_per_dollar": 0.688
   },
   {
    "jackpot": 150000000.0,
-   "sales": 166770234,
-   "per_dollar": 0.739,
-   "set_per_dollar": 0.744
+   "sales": 172662611,
+   "per_dollar": 0.732,
+   "set_per_dollar": 0.736
   },
   {
    "jackpot": 200000000.0,
-   "sales": 217380524,
-   "per_dollar": 0.802,
-   "set_per_dollar": 0.809
+   "sales": 225563581,
+   "per_dollar": 0.791,
+   "set_per_dollar": 0.797
   }
  ],
  "curve_best": {
   "jackpot": 200000000.0,
-  "sales": 217380524,
-  "per_dollar": 0.802,
-  "set_per_dollar": 0.809
+  "sales": 225563581,
+  "per_dollar": 0.791,
+  "set_per_dollar": 0.797
  },
  "break_even": null,
  "break_even_set": null,
  "sweep": [
   {
    "threshold": 4000000.0,
-   "draws": 100,
+   "draws": 101,
    "per_year": 52.7,
-   "per_dollar": 0.427,
-   "per_dollar_random_lines": 0.425,
-   "spend_per_year": 4143.0,
-   "expected_loss_per_year": 2374.0,
-   "real_net": -5719.6,
-   "real_net_per_year": -3015.0
+   "per_dollar": 0.43,
+   "per_dollar_random_lines": 0.428,
+   "spend_per_year": 4142.0,
+   "expected_loss_per_year": 2361.0,
+   "real_net": -5512.6,
+   "real_net_per_year": -2876.0
   },
   {
    "threshold": 5000000.0,
-   "draws": 94,
-   "per_year": 49.5,
-   "per_dollar": 0.434,
-   "per_dollar_random_lines": 0.432,
-   "spend_per_year": 3894.0,
-   "expected_loss_per_year": 2205.0,
-   "real_net": -5336.85,
-   "real_net_per_year": -2813.0
+   "draws": 95,
+   "per_year": 49.6,
+   "per_dollar": 0.437,
+   "per_dollar_random_lines": 0.435,
+   "spend_per_year": 3896.0,
+   "expected_loss_per_year": 2193.0,
+   "real_net": -5117.5,
+   "real_net_per_year": -2670.0
   },
   {
    "threshold": 10000000.0,
-   "draws": 84,
-   "per_year": 44.3,
-   "per_dollar": 0.441,
-   "per_dollar_random_lines": 0.439,
-   "spend_per_year": 3480.0,
-   "expected_loss_per_year": 1946.0,
-   "real_net": -4833.75,
-   "real_net_per_year": -2548.0
+   "draws": 85,
+   "per_year": 44.4,
+   "per_dollar": 0.444,
+   "per_dollar_random_lines": 0.443,
+   "spend_per_year": 3486.0,
+   "expected_loss_per_year": 1937.0,
+   "real_net": -4514.95,
+   "real_net_per_year": -2356.0
   },
   {
    "threshold": 12000000.0,
-   "draws": 71,
-   "per_year": 37.4,
-   "per_dollar": 0.453,
-   "per_dollar_random_lines": 0.451,
-   "spend_per_year": 2941.0,
-   "expected_loss_per_year": 1608.0,
-   "real_net": -3992.85,
-   "real_net_per_year": -2104.0
+   "draws": 72,
+   "per_year": 37.6,
+   "per_dollar": 0.457,
+   "per_dollar_random_lines": 0.455,
+   "spend_per_year": 2953.0,
+   "expected_loss_per_year": 1602.0,
+   "real_net": -3710.3,
+   "real_net_per_year": -1936.0
   },
   {
    "threshold": 20000000.0,
-   "draws": 58,
-   "per_year": 30.6,
-   "per_dollar": 0.469,
-   "per_dollar_random_lines": 0.467,
-   "spend_per_year": 2403.0,
-   "expected_loss_per_year": 1276.0,
-   "real_net": -3293.2,
-   "real_net_per_year": -1736.0
+   "draws": 59,
+   "per_year": 30.8,
+   "per_dollar": 0.474,
+   "per_dollar_random_lines": 0.472,
+   "spend_per_year": 2420.0,
+   "expected_loss_per_year": 1273.0,
+   "real_net": -2946.15,
+   "real_net_per_year": -1537.0
   },
   {
    "threshold": 30000000.0,
-   "draws": 35,
-   "per_year": 18.4,
-   "per_dollar": 0.508,
-   "per_dollar_random_lines": 0.506,
-   "spend_per_year": 1450.0,
-   "expected_loss_per_year": 713.0,
-   "real_net": -1942.95,
-   "real_net_per_year": -1024.0
+   "draws": 36,
+   "per_year": 18.8,
+   "per_dollar": 0.515,
+   "per_dollar_random_lines": 0.513,
+   "spend_per_year": 1476.0,
+   "expected_loss_per_year": 716.0,
+   "real_net": -1997.3,
+   "real_net_per_year": -1042.0
   },
   {
    "threshold": 40000000.0,
-   "draws": 23,
-   "per_year": 12.1,
-   "per_dollar": 0.542,
-   "per_dollar_random_lines": 0.54,
-   "spend_per_year": 953.0,
-   "expected_loss_per_year": 436.0,
-   "real_net": -1215.7,
-   "real_net_per_year": -641.0
+   "draws": 24,
+   "per_year": 12.5,
+   "per_dollar": 0.551,
+   "per_dollar_random_lines": 0.548,
+   "spend_per_year": 984.0,
+   "expected_loss_per_year": 442.0,
+   "real_net": -1383.15,
+   "real_net_per_year": -722.0
   },
   {
    "threshold": 50000000.0,
-   "draws": 16,
-   "per_year": 8.4,
-   "per_dollar": 0.563,
-   "per_dollar_random_lines": 0.561,
-   "spend_per_year": 663.0,
-   "expected_loss_per_year": 289.0,
-   "real_net": -951.65,
-   "real_net_per_year": -502.0
+   "draws": 17,
+   "per_year": 8.9,
+   "per_dollar": 0.574,
+   "per_dollar_random_lines": 0.572,
+   "spend_per_year": 697.0,
+   "expected_loss_per_year": 297.0,
+   "real_net": -1045.85,
+   "real_net_per_year": -546.0
   },
   {
    "threshold": 60000000.0,
-   "draws": 9,
-   "per_year": 4.7,
-   "per_dollar": 0.596,
-   "per_dollar_random_lines": 0.593,
-   "spend_per_year": 373.0,
-   "expected_loss_per_year": 150.0,
-   "real_net": -508.9,
-   "real_net_per_year": -268.0
+   "draws": 10,
+   "per_year": 5.2,
+   "per_dollar": 0.612,
+   "per_dollar_random_lines": 0.608,
+   "spend_per_year": 410.0,
+   "expected_loss_per_year": 159.0,
+   "real_net": -585.95,
+   "real_net_per_year": -306.0
   },
   {
    "threshold": 80000000.0,
-   "draws": 5,
-   "per_year": 2.6,
-   "per_dollar": 0.624,
-   "per_dollar_random_lines": 0.621,
-   "spend_per_year": 207.0,
-   "expected_loss_per_year": 78.0,
-   "real_net": -265.8,
-   "real_net_per_year": -140.0
+   "draws": 6,
+   "per_year": 3.1,
+   "per_dollar": 0.645,
+   "per_dollar_random_lines": 0.641,
+   "spend_per_year": 246.0,
+   "expected_loss_per_year": 87.0,
+   "real_net": -297.85,
+   "real_net_per_year": -155.0
   },
   {
    "threshold": 100000000.0,
-   "draws": 3,
-   "per_year": 1.6,
-   "per_dollar": 0.655,
-   "per_dollar_random_lines": 0.651,
-   "spend_per_year": 124.0,
-   "expected_loss_per_year": 43.0,
-   "real_net": -199.35,
-   "real_net_per_year": -105.0
+   "draws": 4,
+   "per_year": 2.1,
+   "per_dollar": 0.679,
+   "per_dollar_random_lines": 0.674,
+   "spend_per_year": 164.0,
+   "expected_loss_per_year": 53.0,
+   "real_net": -249.25,
+   "real_net_per_year": -130.0
+  },
+  {
+   "threshold": 150000000.0,
+   "draws": 1,
+   "per_year": 0.5,
+   "per_dollar": 0.752,
+   "per_dollar_random_lines": 0.744,
+   "spend_per_year": 41.0,
+   "expected_loss_per_year": 10.0,
+   "real_net": -78.6,
+   "real_net_per_year": -41.0
   }
  ],
  "recommended": {
   "threshold": 60000000.0,
-  "draws": 9,
-  "per_year": 4.7,
-  "per_dollar": 0.596,
-  "per_dollar_random_lines": 0.593,
-  "spend_per_year": 373.0,
-  "expected_loss_per_year": 150.0,
-  "real_net": -508.9,
-  "real_net_per_year": -268.0
+  "draws": 10,
+  "per_year": 5.2,
+  "per_dollar": 0.612,
+  "per_dollar_random_lines": 0.608,
+  "spend_per_year": 410.0,
+  "expected_loss_per_year": 159.0,
+  "real_net": -585.95,
+  "real_net_per_year": -306.0
  }
 }
