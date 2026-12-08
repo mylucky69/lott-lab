@@ -45985,7 +45985,8 @@
   ],
   "sources": [
    "national-lottery",
-   "lotteryguru"
+   "lotteryguru",
+   "lotteryextreme"
   ],
   "jackpot": 8000000.0
  },
@@ -46046,7 +46047,8 @@
   ],
   "sources": [
    "national-lottery",
-   "lotteryguru"
+   "lotteryguru",
+   "lotteryextreme"
   ],
   "jackpot": 15000000.0
  },
@@ -46107,8 +46109,70 @@
   ],
   "sources": [
    "national-lottery",
-   "lotteryguru"
+   "lotteryguru",
+   "lotteryextreme"
   ],
   "jackpot": 4000000.0
+ },
+ {
+  "game": "oz",
+  "draw": 1712,
+  "date": "2026-12-08",
+  "main": [
+   2,
+   3,
+   7,
+   16,
+   21,
+   41,
+   42
+  ],
+  "supp": [
+   6,
+   23,
+   38
+  ],
+  "dividends": [
+   {
+    "div": 1,
+    "winners": 0,
+    "amount": 0.0
+   },
+   {
+    "div": 2,
+    "winners": 5,
+    "amount": 41668.35
+   },
+   {
+    "div": 3,
+    "winners": 60,
+    "amount": 4103.7
+   },
+   {
+    "div": 4,
+    "winners": 475,
+    "amount": 398.75
+   },
+   {
+    "div": 5,
+    "winners": 2844,
+    "amount": 53.3
+   },
+   {
+    "div": 6,
+    "winners": 75190,
+    "amount": 24.95
+   },
+   {
+    "div": 7,
+    "winners": 195223,
+    "amount": 15.45
+   }
+  ],
+  "sources": [
+   "lotteryextreme",
+   "lotteryguru"
+  ],
+  "jackpot": 8000000.0
  }
 ]
