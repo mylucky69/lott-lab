@@ -7,12 +7,12 @@
  "play": false,
  "play_reason": "Jackpot $10 triệu < $50 triệu",
  "min_jackpot": 50000000.0,
- "status": "preview",
+ "status": "locked",
  "strategy": "balanced",
  "strategy_label": "Phủ đều + tránh bộ số phổ biến (khuyến nghị)",
  "based_on": 1594,
  "generated_at": "2026-12-04T05:19:16+11:00",
- "locked_at": null,
+ "locked_at": "2026-12-09T17:02:03+11:00",
  "lines": [
   {
    "main": [
