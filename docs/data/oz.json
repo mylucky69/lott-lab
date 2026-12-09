@@ -56,17 +56,11 @@
  },
  "status": {
   "fetch_ok": true,
-  "error": "national-lottery: https://australia.national-lottery.com/oz-lotto/results-archive-2026: HTTPSConnectionPool(host='australia.national-lottery.com', port=443): Max retries exceeded with url: /oz-lotto/results-archive-2026 (Caused by ConnectTimeoutError(<HTTPSConnection(host='australia.national-lottery.com', port=443) at 0x7416bb3c3ad0>, 'Connection to australia.national-lottery.com timed out. (conne",
-  "changed": true,
-  "checked_at": "2026-12-09T04:15+11:00",
-  "sources_ok": [
-   "lotteryextreme",
-   "lotteryguru"
-  ],
-  "new_draws": [
-   1712
-  ],
-  "last_ok": "2026-12-09T04:15+11:00",
+  "error": null,
+  "changed": false,
+  "checked_at": "2026-12-09T13:46+11:00",
+  "new_draws": [],
+  "last_ok": "2026-12-09T13:46+11:00",
   "history_years": 32
  },
  "config": {
