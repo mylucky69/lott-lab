@@ -52687,7 +52687,8 @@
   ],
   "sources": [
    "national-lottery",
-   "lotteryguru"
+   "lotteryguru",
+   "lotteryextreme"
   ],
   "jackpot": 100000000.0
  },
@@ -52756,8 +52757,78 @@
   ],
   "sources": [
    "national-lottery",
-   "lotteryguru"
+   "lotteryguru",
+   "lotteryextreme"
   ],
   "jackpot": 150000000.0
+ },
+ {
+  "game": "powerball",
+  "draw": 1595,
+  "date": "2026-12-10",
+  "main": [
+   4,
+   8,
+   12,
+   23,
+   31,
+   32,
+   35
+  ],
+  "supp": [
+   8
+  ],
+  "dividends": [
+   {
+    "div": 1,
+    "winners": 0,
+    "amount": 0.0
+   },
+   {
+    "div": 2,
+    "winners": 0,
+    "amount": 0.0
+   },
+   {
+    "div": 3,
+    "winners": 39,
+    "amount": 25477.15
+   },
+   {
+    "div": 4,
+    "winners": 700,
+    "amount": 684.65
+   },
+   {
+    "div": 5,
+    "winners": 1789,
+    "amount": 202.55
+   },
+   {
+    "div": 6,
+    "winners": 25405,
+    "amount": 88.8
+   },
+   {
+    "div": 7,
+    "winners": 31164,
+    "amount": 56.25
+   },
+   {
+    "div": 8,
+    "winners": 158393,
+    "amount": 23.6
+   },
+   {
+    "div": 9,
+    "winners": 456657,
+    "amount": 14.1
+   }
+  ],
+  "sources": [
+   "lotteryextreme",
+   "lotteryguru"
+  ],
+  "jackpot": 10000000.0
  }
 ]
