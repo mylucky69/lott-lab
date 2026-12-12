@@ -58,9 +58,9 @@
   "fetch_ok": true,
   "error": null,
   "changed": false,
-  "checked_at": "2026-12-11T23:08+11:00",
+  "checked_at": "2026-12-12T16:58+11:00",
   "new_draws": [],
-  "last_ok": "2026-12-11T23:08+11:00",
+  "last_ok": "2026-12-12T16:58+11:00",
   "history_years": 32
  },
  "config": {
@@ -380,7 +380,8 @@
    ],
    "sources": [
     "lotteryextreme",
-    "lotteryguru"
+    "lotteryguru",
+    "national-lottery"
    ],
    "jackpot": 8000000.0
   },
