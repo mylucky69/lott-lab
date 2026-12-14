@@ -3,25 +3,155 @@
  "draw": 4739,
  "date": "2026-12-19",
  "lock_at": "2026-12-18T17:00:00+11:00",
- "jackpot": null,
- "play": null,
- "play_reason": "Chưa có thông tin jackpot",
+ "jackpot": 6000000.0,
+ "play": false,
+ "play_reason": "Jackpot $6 triệu < $12 triệu",
  "min_jackpot": 12000000.0,
  "status": "preview",
  "strategy": "balanced",
  "strategy_label": "Phủ đều + tránh bộ số phổ biến (khuyến nghị)",
  "based_on": 4737,
- "generated_at": "2026-12-13T09:32:46+11:00",
+ "generated_at": "2026-12-14T14:30:26+11:00",
  "locked_at": null,
  "lines": [
   {
    "main": [
+    1,
     2,
-    6,
+    21,
+    37,
+    40,
+    45
+   ]
+  },
+  {
+   "main": [
+    1,
+    10,
     14,
-    28,
-    29,
+    22,
+    36,
+    43
+   ]
+  },
+  {
+   "main": [
+    2,
+    3,
+    4,
+    9,
+    34,
+    44
+   ]
+  },
+  {
+   "main": [
+    2,
+    12,
+    19,
+    25,
+    26,
+    43
+   ]
+  },
+  {
+   "main": [
+    3,
+    10,
+    24,
+    26,
+    30,
+    33
+   ]
+  },
+  {
+   "main": [
+    4,
+    5,
+    18,
+    27,
+    38,
     41
+   ]
+  },
+  {
+   "main": [
+    5,
+    21,
+    25,
+    32,
+    33,
+    42
+   ]
+  },
+  {
+   "main": [
+    6,
+    7,
+    17,
+    20,
+    43,
+    45
+   ]
+  },
+  {
+   "main": [
+    6,
+    8,
+    16,
+    21,
+    23,
+    39
+   ]
+  },
+  {
+   "main": [
+    6,
+    9,
+    13,
+    24,
+    36,
+    42
+   ]
+  },
+  {
+   "main": [
+    10,
+    11,
+    12,
+    29,
+    41,
+    42
+   ]
+  },
+  {
+   "main": [
+    11,
+    13,
+    17,
+    18,
+    22,
+    35
+   ]
+  },
+  {
+   "main": [
+    14,
+    15,
+    31,
+    33,
+    39,
+    40
+   ]
+  },
+  {
+   "main": [
+    14,
+    19,
+    20,
+    34,
+    35,
+    37
    ]
   },
   {
@@ -30,18 +160,38 @@
     16,
     17,
     30,
-    31,
+    37,
+    41
+   ]
+  },
+  {
+   "main": [
+    15,
+    23,
+    27,
+    28,
+    29,
+    32
+   ]
+  },
+  {
+   "main": [
+    16,
+    24,
+    25,
+    28,
+    44,
     45
    ]
   },
   {
    "main": [
-    23,
-    24,
-    25,
-    33,
+    29,
+    30,
+    31,
     34,
-    45
+    36,
+    38
    ]
   },
   {
@@ -49,9 +199,9 @@
     32,
     35,
     36,
-    39,
     40,
-    41
+    41,
+    44
    ]
   },
   {
@@ -66,29 +216,74 @@
   }
  ],
  "rules": 5,
- "lines_key": "auto|{'max_expected_loss_per_draw': 12, 'min': 5, 'max': 50, 'target_p_any': 0.5, 'goal': 'p_any'}|None",
+ "lines_key": "auto|{'max_expected_loss_per_draw': 12, 'min': 5, 'max': 50, 'target_p_any': 0.5, 'goal': 'p_any'}|6000000.0",
  "lines_plan": {
   "mode": "auto",
-  "lines": 5,
-  "reason": "Chưa có jackpot hoặc mô hình, dùng số dòng tối thiểu"
+  "lines": 20,
+  "budget": 12.0,
+  "target_p_any": 0.5,
+  "goal": "p_any",
+  "table": [
+   {
+    "lines": 5,
+    "per_dollar": 0.566,
+    "expected_loss": 2.12,
+    "p_any": 0.1161,
+    "p_recoup": 0.1161,
+    "cost": 4.88
+   },
+   {
+    "lines": 10,
+    "per_dollar": 0.509,
+    "expected_loss": 4.79,
+    "p_any": 0.23,
+    "p_recoup": 0.0551,
+    "cost": 9.76
+   },
+   {
+    "lines": 15,
+    "per_dollar": 0.506,
+    "expected_loss": 7.23,
+    "p_any": 0.328,
+    "p_recoup": 0.0898,
+    "cost": 14.64
+   },
+   {
+    "lines": 20,
+    "per_dollar": 0.49,
+    "expected_loss": 9.95,
+    "p_any": 0.4222,
+    "p_recoup": 0.0441,
+    "cost": 19.52
+   },
+   {
+    "lines": 25,
+    "per_dollar": 0.487,
+    "expected_loss": 12.52,
+    "p_any": 0.5121,
+    "p_recoup": 0.06,
+    "cost": 24.4
+   }
+  ],
+  "reason": "Chưa đạt 50% vì vượt trần lỗ $12/kỳ; dùng nhiều dòng nhất trong trần"
  },
  "simulation": {
   "draws": 20000,
-  "p_any": 0.11925,
-  "mean_prizes": 0.12085,
-  "p_any_independent": 0.11362354670380292,
-  "mean_prizes_theory": 0.11917039285161803
+  "p_any": 0.4216,
+  "mean_prizes": 0.4749,
+  "p_any_independent": 0.3827333095192924,
+  "mean_prizes_theory": 0.4766815714064721
  },
  "prize_stats": {
-  "p_any": 0.1194,
-  "p_recoup": 0.1194,
-  "mean_return": 1.6636
+  "p_any": 0.4226,
+  "p_recoup": 0.0436,
+  "mean_return": 6.4412
  },
  "simulation_random": {
   "draws": 20000,
-  "p_any": 0.10975,
-  "mean_prizes": 0.1194,
-  "p_any_independent": 0.11362354670380292,
-  "mean_prizes_theory": 0.11917039285161803
+  "p_any": 0.3861,
+  "mean_prizes": 0.4805,
+  "p_any_independent": 0.3827333095192924,
+  "mean_prizes_theory": 0.4766815714064721
  }
 }
