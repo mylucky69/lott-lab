@@ -1,0 +1,246 @@
+{
+ "game": "oz",
+ "draw": 1714,
+ "date": "2026-12-22",
+ "lock_at": "2026-12-21T17:00:00+11:00",
+ "jackpot": 20000000.0,
+ "play": false,
+ "play_reason": "Jackpot $20 triệu < $50 triệu",
+ "min_jackpot": 50000000.0,
+ "status": "preview",
+ "strategy": "balanced",
+ "strategy_label": "Phủ đều + tránh bộ số phổ biến (khuyến nghị)",
+ "based_on": 1713,
+ "generated_at": "2026-12-16T00:04:20+11:00",
+ "locked_at": null,
+ "lines": [
+  {
+   "main": [
+    1,
+    2,
+    3,
+    19,
+    23,
+    44,
+    46
+   ]
+  },
+  {
+   "main": [
+    1,
+    5,
+    6,
+    21,
+    37,
+    39,
+    42
+   ]
+  },
+  {
+   "main": [
+    2,
+    25,
+    30,
+    38,
+    41,
+    42,
+    47
+   ]
+  },
+  {
+   "main": [
+    3,
+    32,
+    35,
+    37,
+    43,
+    44,
+    45
+   ]
+  },
+  {
+   "main": [
+    4,
+    5,
+    11,
+    17,
+    29,
+    30,
+    34
+   ]
+  },
+  {
+   "main": [
+    6,
+    19,
+    20,
+    22,
+    26,
+    34,
+    47
+   ]
+  },
+  {
+   "main": [
+    7,
+    14,
+    23,
+    24,
+    27,
+    28,
+    36
+   ]
+  },
+  {
+   "main": [
+    8,
+    10,
+    22,
+    28,
+    30,
+    32,
+    39
+   ]
+  },
+  {
+   "main": [
+    8,
+    34,
+    35,
+    36,
+    40,
+    41,
+    46
+   ]
+  },
+  {
+   "main": [
+    9,
+    13,
+    14,
+    21,
+    45,
+    46,
+    47
+   ]
+  },
+  {
+   "main": [
+    9,
+    16,
+    17,
+    24,
+    31,
+    41,
+    44
+   ]
+  },
+  {
+   "main": [
+    10,
+    15,
+    16,
+    25,
+    33,
+    36,
+    45
+   ]
+  },
+  {
+   "main": [
+    12,
+    13,
+    15,
+    26,
+    40,
+    41,
+    43
+   ]
+  },
+  {
+   "main": [
+    12,
+    29,
+    31,
+    32,
+    33,
+    42,
+    46
+   ]
+  },
+  {
+   "main": [
+    18,
+    20,
+    31,
+    38,
+    39,
+    40,
+    45
+   ]
+  }
+ ],
+ "rules": 5,
+ "lines_key": "auto|{'max_expected_loss_per_draw': 12, 'min': 5, 'max': 50, 'target_p_any': 0.5, 'goal': 'p_any'}|20000000.0",
+ "lines_plan": {
+  "mode": "auto",
+  "lines": 15,
+  "budget": 12.0,
+  "target_p_any": 0.5,
+  "goal": "p_any",
+  "table": [
+   {
+    "lines": 5,
+    "per_dollar": 0.526,
+    "expected_loss": 3.46,
+    "p_any": 0.0994,
+    "p_recoup": 0.0994,
+    "cost": 7.3
+   },
+   {
+    "lines": 10,
+    "per_dollar": 0.508,
+    "expected_loss": 7.18,
+    "p_any": 0.1933,
+    "p_recoup": 0.1933,
+    "cost": 14.6
+   },
+   {
+    "lines": 15,
+    "per_dollar": 0.5,
+    "expected_loss": 10.95,
+    "p_any": 0.2785,
+    "p_recoup": 0.097,
+    "cost": 21.9
+   },
+   {
+    "lines": 20,
+    "per_dollar": 0.496,
+    "expected_loss": 14.71,
+    "p_any": 0.3611,
+    "p_recoup": 0.0435,
+    "cost": 29.2
+   }
+  ],
+  "reason": "Chưa đạt 50% vì vượt trần lỗ $12/kỳ; dùng nhiều dòng nhất trong trần"
+ },
+ "simulation": {
+  "draws": 20000,
+  "p_any": 0.2782,
+  "mean_prizes": 0.29885,
+  "p_any_independent": 0.2599386648347527,
+  "mean_prizes_theory": 0.29802183598772225
+ },
+ "prize_stats": {
+  "p_any": 0.2762,
+  "p_recoup": 0.0978,
+  "mean_return": 6.6456
+ },
+ "simulation_random": {
+  "draws": 20000,
+  "p_any": 0.2567,
+  "mean_prizes": 0.2967,
+  "p_any_independent": 0.2599386648347527,
+  "mean_prizes_theory": 0.29802183598772225
+ }
+}

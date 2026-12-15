@@ -46175,5 +46175,66 @@
    "national-lottery"
   ],
   "jackpot": 8000000.0
+ },
+ {
+  "game": "oz",
+  "draw": 1713,
+  "date": "2026-12-15",
+  "main": [
+   1,
+   7,
+   11,
+   16,
+   18,
+   26,
+   40
+  ],
+  "supp": [
+   2,
+   8,
+   25
+  ],
+  "dividends": [
+   {
+    "div": 1,
+    "winners": 0,
+    "amount": 0.0
+   },
+   {
+    "div": 2,
+    "winners": 5,
+    "amount": 51315.05
+   },
+   {
+    "div": 3,
+    "winners": 84,
+    "amount": 3609.85
+   },
+   {
+    "div": 4,
+    "winners": 797,
+    "amount": 292.65
+   },
+   {
+    "div": 5,
+    "winners": 4210,
+    "amount": 44.3
+   },
+   {
+    "div": 6,
+    "winners": 99963,
+    "amount": 23.1
+   },
+   {
+    "div": 7,
+    "winners": 260863,
+    "amount": 14.2
+   }
+  ],
+  "sources": [
+   "national-lottery",
+   "lotteryguru"
+  ],
+  "jackpot": 15000000.0
  }
 ]
