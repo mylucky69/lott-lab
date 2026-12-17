@@ -52831,5 +52831,26 @@
    "national-lottery"
   ],
   "jackpot": 10000000.0
+ },
+ {
+  "game": "powerball",
+  "draw": 1596,
+  "date": "2026-12-17",
+  "main": [
+   9,
+   13,
+   14,
+   19,
+   20,
+   26,
+   28
+  ],
+  "supp": [
+   6
+  ],
+  "dividends": [],
+  "sources": [
+   "national-lottery"
+  ]
  }
 ]

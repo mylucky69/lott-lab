@@ -68,11 +68,18 @@
  },
  "status": {
   "fetch_ok": true,
-  "error": null,
-  "changed": false,
-  "checked_at": "2026-12-17T14:34+11:00",
-  "new_draws": [],
-  "last_ok": "2026-12-17T14:34+11:00",
+  "error": "dividends #1596: https://www.lotteryextreme.com/australia/powerball-dividends(2026-12-17): HTTP 404",
+  "changed": true,
+  "checked_at": "2026-12-17T21:37+11:00",
+  "sources_ok": [
+   "lotteryextreme",
+   "national-lottery",
+   "lotteryguru"
+  ],
+  "new_draws": [
+   1596
+  ],
+  "last_ok": "2026-12-17T21:37+11:00",
   "history_years": 30
  },
  "config": {
@@ -90,198 +97,130 @@
  },
  "next": {
   "game": "powerball",
-  "draw": 1596,
-  "date": "2026-12-17",
-  "lock_at": "2026-12-16T17:00:00+11:00",
-  "jackpot": 20000000.0,
-  "play": false,
-  "play_reason": "Jackpot $20 triệu < $50 triệu",
+  "draw": 1597,
+  "date": "2026-12-24",
+  "lock_at": "2026-12-23T17:00:00+11:00",
+  "jackpot": null,
+  "play": null,
+  "play_reason": "Chưa có thông tin jackpot",
   "min_jackpot": 50000000.0,
-  "status": "locked",
+  "status": "preview",
   "strategy": "balanced",
   "strategy_label": "Phủ đều + tránh bộ số phổ biến (khuyến nghị)",
-  "based_on": 1595,
-  "generated_at": "2026-12-14T14:45:32+11:00",
-  "locked_at": "2026-12-16T17:39:27+11:00",
+  "based_on": 1596,
+  "generated_at": "2026-12-17T21:38:10+11:00",
+  "locked_at": null,
   "lines": [
    {
     "main": [
      1,
-     5,
-     6,
-     12,
-     15,
-     21,
-     33
-    ],
-    "pb": 17
-   },
-   {
-    "main": [
-     1,
-     7,
-     8,
-     19,
-     20,
-     24,
-     25
-    ],
-    "pb": 6
-   },
-   {
-    "main": [
      2,
-     6,
-     10,
-     12,
      14,
-     32,
-     34
+     15,
+     23,
+     28,
+     29
     ],
-    "pb": 15
+    "pb": 5
    },
    {
     "main": [
-     2,
-     8,
-     9,
-     11,
+     3,
      17,
+     22,
+     26,
      27,
-     30
+     32,
+     33
     ],
     "pb": 13
    },
    {
     "main": [
-     3,
      4,
-     7,
-     10,
-     13,
-     23,
-     26
-    ],
-    "pb": 4
-   },
-   {
-    "main": [
-     3,
-     4,
-     18,
-     27,
-     28,
-     31,
-     33
-    ],
-    "pb": 1
-   },
-   {
-    "main": [
      5,
-     13,
-     14,
-     17,
+     9,
+     10,
      18,
      19,
-     29
-    ],
-    "pb": 9
-   },
-   {
-    "main": [
-     9,
-     16,
-     20,
-     21,
-     22,
-     28,
-     35
-    ],
-    "pb": 14
-   },
-   {
-    "main": [
-     15,
-     16,
-     17,
-     25,
-     26,
-     31,
-     32
+     21
     ],
     "pb": 10
    },
    {
     "main": [
-     23,
+     6,
+     12,
+     13,
+     20,
+     31,
+     32,
+     34
+    ],
+    "pb": 3
+   },
+   {
+    "main": [
+     16,
      24,
-     29,
+     25,
      30,
      33,
      34,
      35
     ],
-    "pb": 7
+    "pb": 14
    }
   ],
   "rules": 5,
-  "lines_key": "auto|{'max_expected_loss_per_draw': 12, 'min': 5, 'max': 50, 'target_p_any': 0.5, 'goal': 'p_any'}|20000000.0",
+  "lines_key": "auto|{'max_expected_loss_per_draw': 12, 'min': 5, 'max': 50, 'target_p_any': 0.5, 'goal': 'p_any'}|None",
   "lines_plan": {
    "mode": "auto",
-   "lines": 10,
-   "budget": 12.0,
-   "target_p_any": 0.5,
-   "goal": "p_any",
-   "table": [
-    {
-     "lines": 5,
-     "per_dollar": 0.447,
-     "expected_loss": 4.35,
-     "p_any": 0.1123,
-     "p_recoup": 0.1123,
-     "cost": 7.86
-    },
-    {
-     "lines": 10,
-     "per_dollar": 0.44,
-     "expected_loss": 8.81,
-     "p_any": 0.2232,
-     "p_recoup": 0.0741,
-     "cost": 15.72
-    },
-    {
-     "lines": 15,
-     "per_dollar": 0.435,
-     "expected_loss": 13.32,
-     "p_any": 0.3415,
-     "p_recoup": 0.1113,
-     "cost": 23.58
-    }
-   ],
-   "reason": "Chưa đạt 50% vì vượt trần lỗ $12/kỳ; dùng nhiều dòng nhất trong trần"
+   "lines": 5,
+   "reason": "Chưa có jackpot hoặc mô hình, dùng số dòng tối thiểu"
   },
   "simulation": {
    "draws": 20000,
-   "p_any": 0.22385,
-   "mean_prizes": 0.22545,
-   "p_any_independent": 0.20545958742560977,
-   "mean_prizes_theory": 0.22736678603082452
+   "p_any": 0.11385,
+   "mean_prizes": 0.114,
+   "p_any_independent": 0.10863003608244115,
+   "mean_prizes_theory": 0.11368339301541226
   },
   "prize_stats": {
-   "p_any": 0.2256,
-   "p_recoup": 0.0733,
-   "mean_return": 5.5205
+   "p_any": 0.1131,
+   "p_recoup": 0.1131,
+   "mean_return": 2.6462
   },
   "simulation_random": {
    "draws": 20000,
-   "p_any": 0.1976,
-   "mean_prizes": 0.22945,
-   "p_any_independent": 0.20545958742560977,
-   "mean_prizes_theory": 0.22736678603082452
+   "p_any": 0.11355,
+   "mean_prizes": 0.11415,
+   "p_any_independent": 0.10863003608244115,
+   "mean_prizes_theory": 0.11368339301541226
   }
  },
  "latest": [
+  {
+   "game": "powerball",
+   "draw": 1596,
+   "date": "2026-12-17",
+   "main": [
+    9,
+    13,
+    14,
+    19,
+    20,
+    26,
+    28
+   ],
+   "supp": [
+    6
+   ],
+   "dividends": [],
+   "sources": [
+    "national-lottery"
+   ]
+  },
   {
    "game": "powerball",
    "draw": 1595,
@@ -1260,78 +1199,235 @@
     "national-lottery"
    ],
    "jackpot": 5000000.0
-  },
-  {
-   "game": "powerball",
-   "draw": 1581,
-   "date": "2026-09-03",
-   "main": [
-    1,
-    10,
-    11,
-    14,
-    16,
-    19,
-    32
-   ],
-   "supp": [
-    11
-   ],
-   "dividends": [
-    {
-     "div": 1,
-     "winners": 4,
-     "amount": 5200007.13
-    },
-    {
-     "div": 2,
-     "winners": 40,
-     "amount": 13089.15
-    },
-    {
-     "div": 3,
-     "winners": 34,
-     "amount": 19046.15
-    },
-    {
-     "div": 4,
-     "winners": 756,
-     "amount": 747.2
-    },
-    {
-     "div": 5,
-     "winners": 2047,
-     "amount": 208.65
-    },
-    {
-     "div": 6,
-     "winners": 29648,
-     "amount": 89.7
-    },
-    {
-     "div": 7,
-     "winners": 37392,
-     "amount": 55.25
-    },
-    {
-     "div": 8,
-     "winners": 190142,
-     "amount": 23.2
-    },
-    {
-     "div": 9,
-     "winners": 552916,
-     "amount": 13.7
-    }
-   ],
-   "sources": [
-    "lotteryextreme",
-    "national-lottery"
-   ],
-   "jackpot": 20000000.0
   }
  ],
  "tracking": [
+  {
+   "draw": 1596,
+   "date": "2026-12-17",
+   "status": "settled",
+   "divisions": {
+    "9": 1
+   },
+   "prize": 0.0,
+   "best": 3,
+   "result": {
+    "draw": 1596,
+    "date": "2026-12-17",
+    "main": [
+     9,
+     13,
+     14,
+     19,
+     20,
+     26,
+     28
+    ],
+    "supp": [
+     6
+    ]
+   },
+   "dividends_known": false,
+   "lines": [
+    {
+     "main": [
+      1,
+      5,
+      6,
+      12,
+      15,
+      21,
+      33
+     ],
+     "pb": 17
+    },
+    {
+     "main": [
+      1,
+      7,
+      8,
+      19,
+      20,
+      24,
+      25
+     ],
+     "pb": 6
+    },
+    {
+     "main": [
+      2,
+      6,
+      10,
+      12,
+      14,
+      32,
+      34
+     ],
+     "pb": 15
+    },
+    {
+     "main": [
+      2,
+      8,
+      9,
+      11,
+      17,
+      27,
+      30
+     ],
+     "pb": 13
+    },
+    {
+     "main": [
+      3,
+      4,
+      7,
+      10,
+      13,
+      23,
+      26
+     ],
+     "pb": 4
+    },
+    {
+     "main": [
+      3,
+      4,
+      18,
+      27,
+      28,
+      31,
+      33
+     ],
+     "pb": 1
+    },
+    {
+     "main": [
+      5,
+      13,
+      14,
+      17,
+      18,
+      19,
+      29
+     ],
+     "pb": 9
+    },
+    {
+     "main": [
+      9,
+      16,
+      20,
+      21,
+      22,
+      28,
+      35
+     ],
+     "pb": 14
+    },
+    {
+     "main": [
+      15,
+      16,
+      17,
+      25,
+      26,
+      31,
+      32
+     ],
+     "pb": 10
+    },
+    {
+     "main": [
+      23,
+      24,
+      29,
+      30,
+      33,
+      34,
+      35
+     ],
+     "pb": 7
+    }
+   ],
+   "checks": [
+    {
+     "m": 0,
+     "s": 0,
+     "pb": false,
+     "div": null
+    },
+    {
+     "m": 2,
+     "s": 0,
+     "pb": true,
+     "div": 9
+    },
+    {
+     "m": 1,
+     "s": 0,
+     "pb": false,
+     "div": null
+    },
+    {
+     "m": 1,
+     "s": 0,
+     "pb": false,
+     "div": null
+    },
+    {
+     "m": 2,
+     "s": 0,
+     "pb": false,
+     "div": null
+    },
+    {
+     "m": 1,
+     "s": 0,
+     "pb": false,
+     "div": null
+    },
+    {
+     "m": 3,
+     "s": 0,
+     "pb": false,
+     "div": null
+    },
+    {
+     "m": 3,
+     "s": 0,
+     "pb": false,
+     "div": null
+    },
+    {
+     "m": 1,
+     "s": 0,
+     "pb": false,
+     "div": null
+    },
+    {
+     "m": 0,
+     "s": 0,
+     "pb": false,
+     "div": null
+    }
+   ],
+   "play": false,
+   "play_reason": "Jackpot $20 triệu < $50 triệu",
+   "jackpot": 20000000.0,
+   "prize_stats": {
+    "p_any": 0.2256,
+    "p_recoup": 0.0733,
+    "mean_return": 5.5205
+   },
+   "simulation_random": {
+    "draws": 20000,
+    "p_any": 0.1976,
+    "mean_prizes": 0.22945,
+    "p_any_independent": 0.20545958742560977,
+    "mean_prizes_theory": 0.22736678603082452
+   }
+  },
   {
    "draw": 1595,
    "date": "2026-12-10",
@@ -3310,16 +3406,16 @@
   }
  ],
  "totals": {
-  "draws": 6,
-  "lines": 95,
-  "hit_draws": 1,
-  "expected_hit_draws": 2.08,
-  "random_hit_draws": 1.84,
-  "with_expectation": 6,
+  "draws": 7,
+  "lines": 105,
+  "hit_draws": 2,
+  "expected_hit_draws": 2.31,
+  "random_hit_draws": 2.03,
+  "with_expectation": 7,
   "prize": 0,
-  "prize_lines": 1,
-  "cost": 149.34,
-  "net": -149.34,
+  "prize_lines": 2,
+  "cost": 165.06,
+  "net": -165.06,
   "played": {
    "draws": 3,
    "lines": 60,
@@ -3334,267 +3430,267 @@
   }
  },
  "stats": {
-  "n_draws": 451,
+  "n_draws": 452,
   "first": "2018-04-19",
-  "last": "2026-12-10",
+  "last": "2026-12-17",
   "numbers": [
    {
     "n": 1,
     "count": 88,
     "recent": 4,
-    "gap": 1
+    "gap": 2
    },
    {
     "n": 2,
     "count": 91,
     "recent": 5,
-    "gap": 1
+    "gap": 2
    },
    {
     "n": 3,
     "count": 95,
     "recent": 7,
-    "gap": 3
+    "gap": 4
    },
    {
     "n": 4,
     "count": 90,
     "recent": 3,
-    "gap": 0
+    "gap": 1
    },
    {
     "n": 5,
     "count": 85,
     "recent": 2,
-    "gap": 1
+    "gap": 2
    },
    {
     "n": 6,
     "count": 89,
     "recent": 2,
-    "gap": 10
+    "gap": 11
    },
    {
     "n": 7,
     "count": 103,
     "recent": 4,
-    "gap": 4
+    "gap": 5
    },
    {
     "n": 8,
     "count": 79,
     "recent": 4,
-    "gap": 0
+    "gap": 1
    },
    {
     "n": 9,
-    "count": 104,
-    "recent": 4,
-    "gap": 3
+    "count": 105,
+    "recent": 5,
+    "gap": 0
    },
    {
     "n": 10,
     "count": 87,
     "recent": 4,
-    "gap": 1
+    "gap": 2
    },
    {
     "n": 11,
     "count": 102,
     "recent": 6,
-    "gap": 4
+    "gap": 5
    },
    {
     "n": 12,
     "count": 94,
     "recent": 2,
-    "gap": 0
+    "gap": 1
    },
    {
     "n": 13,
-    "count": 80,
-    "recent": 5,
-    "gap": 4
+    "count": 81,
+    "recent": 6,
+    "gap": 0
    },
    {
     "n": 14,
-    "count": 96,
-    "recent": 4,
-    "gap": 6
+    "count": 97,
+    "recent": 5,
+    "gap": 0
    },
    {
     "n": 15,
     "count": 87,
     "recent": 5,
-    "gap": 8
+    "gap": 9
    },
    {
     "n": 16,
     "count": 92,
     "recent": 4,
-    "gap": 3
+    "gap": 4
    },
    {
     "n": 17,
     "count": 103,
     "recent": 4,
-    "gap": 5
+    "gap": 6
    },
    {
     "n": 18,
     "count": 96,
-    "recent": 3,
-    "gap": 2
+    "recent": 2,
+    "gap": 3
    },
    {
     "n": 19,
-    "count": 95,
-    "recent": 4,
-    "gap": 2
+    "count": 96,
+    "recent": 5,
+    "gap": 0
    },
    {
     "n": 20,
-    "count": 93,
+    "count": 94,
     "recent": 3,
-    "gap": 7
+    "gap": 0
    },
    {
     "n": 21,
     "count": 86,
     "recent": 3,
-    "gap": 1
+    "gap": 2
    },
    {
     "n": 22,
     "count": 94,
-    "recent": 6,
-    "gap": 5
+    "recent": 5,
+    "gap": 6
    },
    {
     "n": 23,
     "count": 94,
     "recent": 2,
-    "gap": 0
+    "gap": 1
    },
    {
     "n": 24,
     "count": 88,
     "recent": 5,
-    "gap": 2
+    "gap": 3
    },
    {
     "n": 25,
     "count": 90,
     "recent": 2,
-    "gap": 2
+    "gap": 3
    },
    {
     "n": 26,
-    "count": 79,
+    "count": 80,
     "recent": 4,
-    "gap": 7
+    "gap": 0
    },
    {
     "n": 27,
     "count": 89,
     "recent": 4,
-    "gap": 4
+    "gap": 5
    },
    {
     "n": 28,
-    "count": 88,
-    "recent": 2,
-    "gap": 13
+    "count": 89,
+    "recent": 3,
+    "gap": 0
    },
    {
     "n": 29,
     "count": 78,
     "recent": 2,
-    "gap": 13
+    "gap": 14
    },
    {
     "n": 30,
     "count": 96,
     "recent": 3,
-    "gap": 5
+    "gap": 6
    },
    {
     "n": 31,
     "count": 74,
-    "recent": 5,
-    "gap": 0
+    "recent": 4,
+    "gap": 1
    },
    {
     "n": 32,
     "count": 98,
     "recent": 7,
-    "gap": 0
+    "gap": 1
    },
    {
     "n": 33,
     "count": 80,
     "recent": 3,
-    "gap": 1
+    "gap": 2
    },
    {
     "n": 34,
     "count": 90,
-    "recent": 7,
-    "gap": 2
+    "recent": 6,
+    "gap": 3
    },
    {
     "n": 35,
     "count": 84,
-    "recent": 6,
-    "gap": 0
+    "recent": 5,
+    "gap": 1
    }
   ],
-  "expected_count": 90.2,
-  "chi2": 21.192904656319286,
-  "p_chi2": 0.9575523327024258,
-  "mean_overlap": 1.4288888888888889,
+  "expected_count": 90.4,
+  "chi2": 21.287610619469024,
+  "p_chi2": 0.9561050758883815,
+  "mean_overlap": 1.4257206208425721,
   "expected_overlap": 1.4,
-  "p_serial": 0.5277356105888065,
+  "p_serial": 0.5740232732888069,
   "odd": [
    {
     "odd": 0,
     "observed": 4,
-    "expected": 1.3043381535038931
+    "expected": 1.307230255839822
    },
    {
     "odd": 1,
     "observed": 11,
-    "expected": 14.940600667408232
+    "expected": 14.973728385074326
    },
    {
     "odd": 2,
     "observed": 59,
-    "expected": 63.497552836484985
+    "expected": 63.63834563656588
    },
    {
     "odd": 3,
-    "observed": 139,
-    "expected": 130.25139043381535
+    "observed": 140,
+    "expected": 130.54019617757103
    },
    {
     "odd": 4,
     "observed": 138,
-    "expected": 139.5550611790879
+    "expected": 139.8644959045404
    },
    {
     "odd": 5,
     "observed": 82,
-    "expected": 78.15083426028922
+    "expected": 78.32411770654262
    },
    {
     "odd": 6,
     "observed": 17,
-    "expected": 21.165850945494995
+    "expected": 21.212781878855292
    },
    {
     "odd": 7,
     "observed": 1,
-    "expected": 2.1343715239154615
+    "expected": 2.139104055010618
    }
   ],
   "pb": [
@@ -3620,7 +3716,7 @@
    },
    {
     "n": 6,
-    "count": 27
+    "count": 28
    },
    {
     "n": 7,
@@ -3679,8 +3775,8 @@
     "count": 26
    }
   ],
-  "pb_expected": 22.55,
-  "p_chi2_pb": 0.3633454716746276
+  "pb_expected": 22.6,
+  "p_chi2_pb": 0.3412184099087313
  },
  "backtest": {
   "strategies": {
@@ -4572,15 +4668,8 @@
   "price": 1.572,
   "low_div_ev": 0.5487,
   "entries": 63005597.165602654,
-  "jackpot": 20000000.0,
-  "set_ratio": 1.0061,
-  "ev_line": 0.6836,
-  "per_dollar": 0.435,
-  "per_dollar_busy": 0.427,
-  "expected_sales": 35179453,
-  "break_even_jackpot": null,
-  "rating": "low",
-  "jackpot_source": "lotteryguru.com"
+  "jackpot": null,
+  "jackpot_source": null
  },
  "history": {
   "cursor": "2018-04-12",
