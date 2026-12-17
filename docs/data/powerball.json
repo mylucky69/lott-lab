@@ -68,18 +68,14 @@
  },
  "status": {
   "fetch_ok": true,
-  "error": "dividends #1596: https://www.lotteryextreme.com/australia/powerball-dividends(2026-12-17): HTTP 404",
+  "error": null,
   "changed": true,
-  "checked_at": "2026-12-17T21:37+11:00",
+  "checked_at": "2026-12-18T03:58+11:00",
   "sources_ok": [
-   "lotteryextreme",
-   "national-lottery",
    "lotteryguru"
   ],
-  "new_draws": [
-   1596
-  ],
-  "last_ok": "2026-12-17T21:37+11:00",
+  "new_draws": [],
+  "last_ok": "2026-12-18T03:58+11:00",
   "history_years": 30
  },
  "config": {
@@ -100,64 +96,112 @@
   "draw": 1597,
   "date": "2026-12-24",
   "lock_at": "2026-12-23T17:00:00+11:00",
-  "jackpot": null,
-  "play": null,
-  "play_reason": "Chưa có thông tin jackpot",
+  "jackpot": 30000000.0,
+  "play": false,
+  "play_reason": "Jackpot $30 triệu < $50 triệu",
   "min_jackpot": 50000000.0,
   "status": "preview",
   "strategy": "balanced",
   "strategy_label": "Phủ đều + tránh bộ số phổ biến (khuyến nghị)",
   "based_on": 1596,
-  "generated_at": "2026-12-17T21:38:10+11:00",
+  "generated_at": "2026-12-18T03:58:32+11:00",
   "locked_at": null,
   "lines": [
    {
     "main": [
      1,
      2,
-     14,
-     15,
-     23,
-     28,
-     29
+     5,
+     10,
+     13,
+     29,
+     33
     ],
-    "pb": 5
+    "pb": 17
+   },
+   {
+    "main": [
+     1,
+     8,
+     19,
+     24,
+     26,
+     31,
+     32
+    ],
+    "pb": 1
+   },
+   {
+    "main": [
+     2,
+     6,
+     12,
+     14,
+     31,
+     32,
+     35
+    ],
+    "pb": 7
    },
    {
     "main": [
      3,
-     17,
-     22,
-     26,
-     27,
-     32,
-     33
+     4,
+     5,
+     14,
+     15,
+     23,
+     24
     ],
-    "pb": 13
+    "pb": 4
    },
    {
     "main": [
      4,
-     5,
      9,
      10,
      18,
-     19,
-     21
+     20,
+     31,
+     34
+    ],
+    "pb": 14
+   },
+   {
+    "main": [
+     6,
+     7,
+     8,
+     16,
+     17,
+     18,
+     27
     ],
     "pb": 10
    },
    {
     "main": [
-     6,
+     9,
+     11,
      12,
-     13,
-     20,
-     31,
-     32,
-     34
+     19,
+     22,
+     29,
+     30
     ],
-    "pb": 3
+    "pb": 12
+   },
+   {
+    "main": [
+     15,
+     17,
+     20,
+     25,
+     28,
+     29,
+     32
+    ],
+    "pb": 11
    },
    {
     "main": [
@@ -169,34 +213,75 @@
      34,
      35
     ],
-    "pb": 14
+    "pb": 18
+   },
+   {
+    "main": [
+     21,
+     22,
+     23,
+     26,
+     27,
+     28,
+     34
+    ],
+    "pb": 9
    }
   ],
   "rules": 5,
-  "lines_key": "auto|{'max_expected_loss_per_draw': 12, 'min': 5, 'max': 50, 'target_p_any': 0.5, 'goal': 'p_any'}|None",
+  "lines_key": "auto|{'max_expected_loss_per_draw': 12, 'min': 5, 'max': 50, 'target_p_any': 0.5, 'goal': 'p_any'}|30000000.0",
   "lines_plan": {
    "mode": "auto",
-   "lines": 5,
-   "reason": "Chưa có jackpot hoặc mô hình, dùng số dòng tối thiểu"
+   "lines": 10,
+   "budget": 12.0,
+   "target_p_any": 0.5,
+   "goal": "p_any",
+   "table": [
+    {
+     "lines": 5,
+     "per_dollar": 0.479,
+     "expected_loss": 4.09,
+     "p_any": 0.1121,
+     "p_recoup": 0.1121,
+     "cost": 7.86
+    },
+    {
+     "lines": 10,
+     "per_dollar": 0.474,
+     "expected_loss": 8.28,
+     "p_any": 0.226,
+     "p_recoup": 0.0732,
+     "cost": 15.72
+    },
+    {
+     "lines": 15,
+     "per_dollar": 0.472,
+     "expected_loss": 12.45,
+     "p_any": 0.3396,
+     "p_recoup": 0.1117,
+     "cost": 23.58
+    }
+   ],
+   "reason": "Chưa đạt 50% vì vượt trần lỗ $12/kỳ; dùng nhiều dòng nhất trong trần"
   },
   "simulation": {
    "draws": 20000,
-   "p_any": 0.11385,
-   "mean_prizes": 0.114,
-   "p_any_independent": 0.10863003608244115,
-   "mean_prizes_theory": 0.11368339301541226
+   "p_any": 0.2237,
+   "mean_prizes": 0.2255,
+   "p_any_independent": 0.20545958742560977,
+   "mean_prizes_theory": 0.22736678603082452
   },
   "prize_stats": {
-   "p_any": 0.1131,
-   "p_recoup": 0.1131,
-   "mean_return": 2.6462
+   "p_any": 0.2261,
+   "p_recoup": 0.0739,
+   "mean_return": 5.1852
   },
   "simulation_random": {
    "draws": 20000,
-   "p_any": 0.11355,
-   "mean_prizes": 0.11415,
-   "p_any_independent": 0.10863003608244115,
-   "mean_prizes_theory": 0.11368339301541226
+   "p_any": 0.21435,
+   "mean_prizes": 0.23735,
+   "p_any_independent": 0.20545958742560977,
+   "mean_prizes_theory": 0.22736678603082452
   }
  },
  "latest": [
@@ -216,10 +301,58 @@
    "supp": [
     6
    ],
-   "dividends": [],
+   "dividends": [
+    {
+     "div": 1,
+     "winners": 0,
+     "amount": 0.0
+    },
+    {
+     "div": 2,
+     "winners": 3,
+     "amount": 188666.45
+    },
+    {
+     "div": 3,
+     "winners": 57,
+     "amount": 12281.6
+    },
+    {
+     "div": 4,
+     "winners": 1137,
+     "amount": 537.1
+    },
+    {
+     "div": 5,
+     "winners": 2151,
+     "amount": 214.65
+    },
+    {
+     "div": 6,
+     "winners": 31471,
+     "amount": 91.35
+    },
+    {
+     "div": 7,
+     "winners": 41396,
+     "amount": 53.95
+    },
+    {
+     "div": 8,
+     "winners": 201974,
+     "amount": 23.6
+    },
+    {
+     "div": 9,
+     "winners": 582492,
+     "amount": 14.05
+    }
+   ],
    "sources": [
-    "national-lottery"
-   ]
+    "national-lottery",
+    "lotteryguru"
+   ],
+   "jackpot": 20000000.0
   },
   {
    "game": "powerball",
@@ -4666,10 +4799,17 @@
  },
  "value": {
   "price": 1.572,
-  "low_div_ev": 0.5487,
-  "entries": 63005597.165602654,
-  "jackpot": null,
-  "jackpot_source": null
+  "low_div_ev": 0.5474,
+  "entries": 50599356.26917844,
+  "jackpot": 30000000.0,
+  "set_ratio": 1.0156,
+  "ev_line": 0.748,
+  "per_dollar": 0.476,
+  "per_dollar_busy": 0.474,
+  "expected_sales": 45746102,
+  "break_even_jackpot": null,
+  "rating": "low",
+  "jackpot_source": "lotteryguru.com"
  },
  "history": {
   "cursor": "2018-04-12",

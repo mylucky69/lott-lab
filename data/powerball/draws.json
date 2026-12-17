@@ -52848,9 +52848,57 @@
   "supp": [
    6
   ],
-  "dividends": [],
+  "dividends": [
+   {
+    "div": 1,
+    "winners": 0,
+    "amount": 0.0
+   },
+   {
+    "div": 2,
+    "winners": 3,
+    "amount": 188666.45
+   },
+   {
+    "div": 3,
+    "winners": 57,
+    "amount": 12281.6
+   },
+   {
+    "div": 4,
+    "winners": 1137,
+    "amount": 537.1
+   },
+   {
+    "div": 5,
+    "winners": 2151,
+    "amount": 214.65
+   },
+   {
+    "div": 6,
+    "winners": 31471,
+    "amount": 91.35
+   },
+   {
+    "div": 7,
+    "winners": 41396,
+    "amount": 53.95
+   },
+   {
+    "div": 8,
+    "winners": 201974,
+    "amount": 23.6
+   },
+   {
+    "div": 9,
+    "winners": 582492,
+    "amount": 14.05
+   }
+  ],
   "sources": [
-   "national-lottery"
-  ]
+   "national-lottery",
+   "lotteryguru"
+  ],
+  "jackpot": 20000000.0
  }
 ]
