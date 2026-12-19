@@ -59239,5 +59239,59 @@
    "national-lottery"
   ],
   "jackpot": 6000000.0
+ },
+ {
+  "game": "saturday",
+  "draw": 4739,
+  "date": "2026-12-19",
+  "main": [
+   15,
+   17,
+   18,
+   28,
+   40,
+   45
+  ],
+  "supp": [
+   7,
+   8
+  ],
+  "dividends": [
+   {
+    "div": 1,
+    "winners": 5,
+    "amount": 1242442.31
+   },
+   {
+    "div": 2,
+    "winners": 45,
+    "amount": 13261.1
+   },
+   {
+    "div": 3,
+    "winners": 832,
+    "amount": 1085.75
+   },
+   {
+    "div": 4,
+    "winners": 45877,
+    "amount": 29.25
+   },
+   {
+    "div": 5,
+    "winners": 134759,
+    "amount": 15.55
+   },
+   {
+    "div": 6,
+    "winners": 669764,
+    "amount": 10.6
+   }
+  ],
+  "sources": [
+   "lotteryextreme",
+   "lotteryguru"
+  ],
+  "jackpot": 6000000.0
  }
 ]
