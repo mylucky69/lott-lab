@@ -7,7 +7,7 @@
  "play": false,
  "play_reason": "Jackpot $20 triệu < $50 triệu",
  "min_jackpot": 50000000.0,
- "status": "locked",
+ "status": "settled",
  "strategy": "balanced",
  "strategy_label": "Phủ đều + tránh bộ số phổ biến (khuyến nghị)",
  "based_on": 1713,
@@ -242,5 +242,121 @@
   "mean_prizes": 0.2967,
   "p_any_independent": 0.2599386648347527,
   "mean_prizes_theory": 0.29802183598772225
- }
+ },
+ "result": {
+  "draw": 1714,
+  "date": "2026-12-22",
+  "main": [
+   13,
+   14,
+   21,
+   22,
+   23,
+   30,
+   47
+  ],
+  "supp": [
+   1,
+   36,
+   46
+  ]
+ },
+ "checks": [
+  {
+   "m": 1,
+   "s": 2,
+   "pb": false,
+   "div": null
+  },
+  {
+   "m": 1,
+   "s": 1,
+   "pb": false,
+   "div": null
+  },
+  {
+   "m": 2,
+   "s": 0,
+   "pb": false,
+   "div": null
+  },
+  {
+   "m": 0,
+   "s": 0,
+   "pb": false,
+   "div": null
+  },
+  {
+   "m": 1,
+   "s": 0,
+   "pb": false,
+   "div": null
+  },
+  {
+   "m": 2,
+   "s": 0,
+   "pb": false,
+   "div": null
+  },
+  {
+   "m": 2,
+   "s": 1,
+   "pb": false,
+   "div": null
+  },
+  {
+   "m": 2,
+   "s": 0,
+   "pb": false,
+   "div": null
+  },
+  {
+   "m": 0,
+   "s": 2,
+   "pb": false,
+   "div": null
+  },
+  {
+   "m": 4,
+   "s": 1,
+   "pb": false,
+   "div": 6
+  },
+  {
+   "m": 0,
+   "s": 0,
+   "pb": false,
+   "div": null
+  },
+  {
+   "m": 0,
+   "s": 1,
+   "pb": false,
+   "div": null
+  },
+  {
+   "m": 1,
+   "s": 0,
+   "pb": false,
+   "div": null
+  },
+  {
+   "m": 0,
+   "s": 1,
+   "pb": false,
+   "div": null
+  },
+  {
+   "m": 0,
+   "s": 0,
+   "pb": false,
+   "div": null
+  }
+ ],
+ "divisions": {
+  "6": 1
+ },
+ "prize": 26.25,
+ "best": 4,
+ "dividends_known": true
 }
