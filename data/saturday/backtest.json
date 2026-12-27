@@ -4,15 +4,15 @@
    "label": "Phủ đều + tránh bộ số phổ biến (khuyến nghị)",
    "draws": 150,
    "lines": 7500,
-   "mean_match": 0.7986666666666666,
+   "mean_match": 0.7998666666666666,
    "divisions": {
-    "4": 6,
-    "5": 27,
-    "6": 140
+    "4": 12,
+    "5": 16,
+    "6": 134
    },
-   "prize_lines": 173,
-   "prize_total": 1892.95,
-   "p_value": 0.7049607499321444
+   "prize_lines": 162,
+   "prize_total": 1825.55,
+   "p_value": 0.21167454682990378
   },
   "hot": {
    "label": "Ưu tiên số ra nhiều trong 30 kỳ gần nhất",
@@ -20,41 +20,42 @@
    "lines": 7500,
    "mean_match": 0.798,
    "divisions": {
-    "4": 7,
-    "5": 23,
-    "6": 145
+    "3": 1,
+    "4": 12,
+    "5": 20,
+    "6": 157
    },
-   "prize_lines": 175,
-   "prize_total": 1916.75,
-   "p_value": 0.820288531023635
+   "prize_lines": 190,
+   "prize_total": 2935.45,
+   "p_value": 0.3839729945341379
   },
   "cold": {
    "label": "Ưu tiên số lâu chưa ra / ra ít",
    "draws": 150,
    "lines": 7500,
-   "mean_match": 0.7984,
+   "mean_match": 0.8029333333333334,
    "divisions": {
-    "4": 12,
-    "5": 26,
-    "6": 144
+    "4": 13,
+    "5": 28,
+    "6": 141
    },
    "prize_lines": 182,
-   "prize_total": 2083.8,
+   "prize_total": 2158.55,
    "p_value": 0.7910040375891922
   },
   "random": {
    "label": "Ngẫu nhiên hoàn toàn (mốc so sánh)",
    "draws": 150,
    "lines": 7500,
-   "mean_match": 0.8086666666666666,
+   "mean_match": 0.8070666666666667,
    "divisions": {
     "4": 6,
     "5": 32,
-    "6": 152
+    "6": 150
    },
-   "prize_lines": 190,
-   "prize_total": 2075.5,
-   "p_value": 0.3839729945341379
+   "prize_lines": 188,
+   "prize_total": 2058.7,
+   "p_value": 0.47199536159743416
   }
  },
  "theory": {
@@ -70,7 +71,7 @@
   }
  },
  "draws": 150,
- "from": "2024-02-10",
- "to": "2026-12-19",
- "run_at": "2026-12-20T20:04+11:00"
+ "from": "2024-02-17",
+ "to": "2026-12-26",
+ "run_at": "2026-12-27T20:54+11:00"
 }

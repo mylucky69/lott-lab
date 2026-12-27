@@ -4641,15 +4641,15 @@
     "label": "Phủ đều + tránh bộ số phổ biến (khuyến nghị)",
     "draws": 150,
     "lines": 7500,
-    "mean_match": 0.7986666666666666,
+    "mean_match": 0.7998666666666666,
     "divisions": {
-     "4": 6,
-     "5": 27,
-     "6": 140
+     "4": 12,
+     "5": 16,
+     "6": 134
     },
-    "prize_lines": 173,
-    "prize_total": 1892.95,
-    "p_value": 0.7049607499321444
+    "prize_lines": 162,
+    "prize_total": 1825.55,
+    "p_value": 0.21167454682990378
    },
    "hot": {
     "label": "Ưu tiên số ra nhiều trong 30 kỳ gần nhất",
@@ -4657,41 +4657,42 @@
     "lines": 7500,
     "mean_match": 0.798,
     "divisions": {
-     "4": 7,
-     "5": 23,
-     "6": 145
+     "3": 1,
+     "4": 12,
+     "5": 20,
+     "6": 157
     },
-    "prize_lines": 175,
-    "prize_total": 1916.75,
-    "p_value": 0.820288531023635
+    "prize_lines": 190,
+    "prize_total": 2935.45,
+    "p_value": 0.3839729945341379
    },
    "cold": {
     "label": "Ưu tiên số lâu chưa ra / ra ít",
     "draws": 150,
     "lines": 7500,
-    "mean_match": 0.7984,
+    "mean_match": 0.8029333333333334,
     "divisions": {
-     "4": 12,
-     "5": 26,
-     "6": 144
+     "4": 13,
+     "5": 28,
+     "6": 141
     },
     "prize_lines": 182,
-    "prize_total": 2083.8,
+    "prize_total": 2158.55,
     "p_value": 0.7910040375891922
    },
    "random": {
     "label": "Ngẫu nhiên hoàn toàn (mốc so sánh)",
     "draws": 150,
     "lines": 7500,
-    "mean_match": 0.8086666666666666,
+    "mean_match": 0.8070666666666667,
     "divisions": {
      "4": 6,
      "5": 32,
-     "6": 152
+     "6": 150
     },
-    "prize_lines": 190,
-    "prize_total": 2075.5,
-    "p_value": 0.3839729945341379
+    "prize_lines": 188,
+    "prize_total": 2058.7,
+    "p_value": 0.47199536159743416
    }
   },
   "theory": {
@@ -4707,71 +4708,71 @@
    }
   },
   "draws": 150,
-  "from": "2024-02-10",
-  "to": "2026-12-19",
-  "run_at": "2026-12-20T20:04+11:00"
+  "from": "2024-02-17",
+  "to": "2026-12-26",
+  "run_at": "2026-12-27T20:54+11:00"
  },
  "models": {
   "game": "saturday",
-  "draws": 2105,
-  "tested": 1579,
+  "draws": 2106,
+  "tested": 1580,
   "chance_topk": 0.8,
   "methods": {
    "random": {
     "label": "Ngẫu nhiên (mốc so sánh)",
-    "topk_mean": 0.8201393286890437,
-    "topk_p": 0.3180184952514989,
-    "rank_mean": 0.5045819179764716,
-    "rank_p": 0.13246318491710204
+    "topk_mean": 0.8208860759493671,
+    "topk_p": 0.3004373269871466,
+    "rank_mean": 0.5045646336785578,
+    "rank_p": 0.1338563378446083
    },
    "frequency": {
     "label": "Tần suất toàn bộ lịch sử",
-    "topk_mean": 0.7960734642178594,
-    "topk_p": 0.8413387076775212,
-    "rank_mean": 0.503502408505575,
-    "rank_p": 0.24401517721981528
+    "topk_mean": 0.7968354430379747,
+    "topk_p": 0.8718451840199445,
+    "rank_mean": 0.5035313578826236,
+    "rank_p": 0.24009934429794957
    },
    "hot": {
     "label": "Số nóng (10 kỳ gần nhất)",
-    "topk_mean": 0.77897403419886,
-    "topk_p": 0.28118831048016785,
-    "rank_mean": 0.4987213810044715,
-    "rank_p": 0.6737322114269146
+    "topk_mean": 0.779113924050633,
+    "topk_p": 0.28410779467637853,
+    "rank_mean": 0.4986574606827771,
+    "rank_p": 0.6583383171771018
    },
    "cold": {
     "label": "Số lạnh (lâu chưa ra)",
-    "topk_mean": 0.8340721975934136,
-    "topk_p": 0.09501275038060118,
-    "rank_mean": 0.5038166657071026,
-    "rank_p": 0.20754852587188785
+    "topk_mean": 0.8335443037974684,
+    "topk_p": 0.10014026243715,
+    "rank_mean": 0.503759110088224,
+    "rank_p": 0.2143491312739447
    },
    "markov": {
     "label": "Chuỗi Markov (kỳ trước → kỳ sau)",
-    "topk_mean": 0.7929069031032299,
-    "topk_p": 0.716925892600049,
-    "rank_mean": 0.5031521676550176,
-    "rank_p": 0.2947340055636489
+    "topk_mean": 0.7924050632911392,
+    "topk_p": 0.6977650574330679,
+    "rank_mean": 0.5031309934790948,
+    "rank_p": 0.29781182798798606
    },
    "logistic": {
     "label": "Hồi quy logistic, 5 kỳ gần nhất",
-    "topk_mean": 0.7732742241925269,
-    "topk_p": 0.1664857105138247,
-    "rank_mean": 0.5015448979983494,
-    "rank_p": 0.6091477841610309
+    "topk_mean": 0.7727848101265823,
+    "topk_p": 0.15873319223977977,
+    "rank_mean": 0.5014096662830839,
+    "rank_p": 0.6407189172441331
    },
    "forest": {
     "label": "Random Forest, 5 kỳ gần nhất",
-    "topk_mean": 0.8055731475617479,
-    "topk_p": 0.7707722915025985,
-    "rank_mean": 0.5023869153856487,
-    "rank_p": 0.4307103310160635
+    "topk_mean": 0.8050632911392405,
+    "topk_p": 0.7911761392660148,
+    "rank_mean": 0.5023110855389336,
+    "rank_p": 0.44529547047616064
    },
    "mlp": {
     "label": "Mạng nơ-ron (như các repo LSTM), 5 kỳ gần nhất",
-    "topk_mean": 0.7979734008866372,
-    "topk_p": 0.9205580157492989,
-    "rank_mean": 0.5012642255359164,
-    "rank_p": 0.6766316651325283
+    "topk_mean": 0.7981012658227848,
+    "topk_p": 0.9255096426650176,
+    "rank_mean": 0.5011915036440352,
+    "rank_p": 0.6942015444788694
    }
   }
  },
@@ -4779,42 +4780,42 @@
   "game": "saturday",
   "price": 0.976,
   "lines": 50,
-  "draws_with_jackpot": 103,
+  "draws_with_jackpot": 104,
   "from": "2025-01-04",
-  "to": "2026-12-19",
+  "to": "2026-12-26",
   "years_covered": 2.0,
   "thresholds": [
    {
     "threshold": 0,
-    "draws": 103,
+    "draws": 104,
     "share_of_draws": 1.0,
     "realised": {
-     "cost": 5026.4,
-     "won": 2608.4,
-     "net": -2418.0,
-     "prize_lines": 136
+     "cost": 5075.2,
+     "won": 1302.35,
+     "net": -3772.85,
+     "prize_lines": 112
     },
     "expected_per_dollar": 0.464,
     "best_draw_per_dollar": 0.71,
     "simulated": {
      "1": {
-      "p_profit": 0.0053,
-      "median": -1830.55,
+      "p_profit": 0.00525,
+      "median": -1830.1499999999996,
       "spent": 2537.6
      },
      "5": {
-      "p_profit": 0.01695,
-      "median": -9059.949999999997,
+      "p_profit": 0.01685,
+      "median": -9059.05,
       "spent": 12688.0
      },
      "10": {
-      "p_profit": 0.00405,
-      "median": -17858.099999999995,
+      "p_profit": 0.00395,
+      "median": -17845.374999999993,
       "spent": 25376.0
      },
      "30": {
-      "p_profit": 0.00905,
-      "median": -53174.19999999998,
+      "p_profit": 0.00915,
+      "median": -53145.84999999999,
       "spent": 76128.0
      }
     }
@@ -4822,35 +4823,35 @@
    {
     "threshold": 10000000.0,
     "draws": 17,
-    "share_of_draws": 0.165,
+    "share_of_draws": 0.163,
     "realised": {
      "cost": 829.6,
-     "won": 281.65,
-     "net": -547.95,
-     "prize_lines": 25
+     "won": 129.75,
+     "net": -699.85,
+     "prize_lines": 12
     },
     "expected_per_dollar": 0.558,
     "best_draw_per_dollar": 0.71,
     "simulated": {
      "1": {
-      "p_profit": 0.0121,
-      "median": -297.09999999999997,
-      "spent": 418.41607999999997
+      "p_profit": 0.01225,
+      "median": -294.72499999999997,
+      "spent": 414.43399999999997
      },
      "5": {
-      "p_profit": 0.0056,
-      "median": -1498.5,
-      "spent": 2091.9096
+      "p_profit": 0.0049,
+      "median": -1480.525,
+      "spent": 2072.66288
      },
      "10": {
-      "p_profit": 0.0073,
-      "median": -2987.6499999999996,
-      "spent": 4185.34908
+      "p_profit": 0.00725,
+      "median": -2959.3,
+      "spent": 4145.547799999999
      },
      "30": {
-      "p_profit": 0.01665,
-      "median": -8897.5,
-      "spent": 12564.001639999999
+      "p_profit": 0.01585,
+      "median": -8812.95,
+      "spent": 12444.6466
      }
     }
    },
@@ -4860,32 +4861,32 @@
     "share_of_draws": 0.087,
     "realised": {
      "cost": 439.2,
-     "won": 144.05,
-     "net": -295.15,
-     "prize_lines": 13
+     "won": 89.9,
+     "net": -349.3,
+     "prize_lines": 8
     },
     "expected_per_dollar": 0.583,
     "best_draw_per_dollar": 0.71,
     "simulated": {
      "1": {
-      "p_profit": 0.00685,
-      "median": -155.89999999999998,
-      "spent": 223.04283999999998
+      "p_profit": 0.0082,
+      "median": -153.72499999999997,
+      "spent": 220.95176
      },
      "5": {
-      "p_profit": 0.01425,
-      "median": -797.0749999999999,
-      "spent": 1109.7608
+      "p_profit": 0.0159,
+      "median": -788.0249999999999,
+      "spent": 1098.5002
      },
      "10": {
-      "p_profit": 0.00455,
-      "median": -1593.3000000000002,
-      "spent": 2218.71152
+      "p_profit": 0.0046,
+      "median": -1575.85,
+      "spent": 2196.17568
      },
      "30": {
-      "p_profit": 0.01055,
-      "median": -4753.924999999998,
-      "spent": 6657.991399999999
+      "p_profit": 0.0107,
+      "median": -4702.424999999999,
+      "spent": 6591.9893999999995
      }
     }
    },
@@ -4895,32 +4896,32 @@
     "share_of_draws": 0.01,
     "realised": {
      "cost": 48.8,
-     "won": 18.2,
-     "net": -30.6,
-     "prize_lines": 2
+     "won": 9.1,
+     "net": -39.7,
+     "prize_lines": 1
     },
     "expected_per_dollar": 0.534,
     "best_draw_per_dollar": 0.534,
     "simulated": {
      "1": {
-      "p_profit": 0.00425,
+      "p_profit": 0.00485,
       "median": 0.0,
-      "spent": 24.156
+      "spent": 24.02424
      },
      "5": {
-      "p_profit": 0.0063,
+      "p_profit": 0.00625,
       "median": -81.89999999999999,
-      "spent": 122.35379999999999
+      "spent": 121.29484
      },
      "10": {
-      "p_profit": 0.00705,
-      "median": -171.2,
-      "spent": 245.01015999999998
+      "p_profit": 0.00735,
+      "median": -170.4,
+      "spent": 243.6462
      },
      "30": {
-      "p_profit": 0.01885,
-      "median": -531.05,
-      "spent": 737.4094799999999
+      "p_profit": 0.0187,
+      "median": -526.9,
+      "spent": 731.55836
      }
     }
    },
@@ -4941,159 +4942,159 @@
  "optimize": {
   "game": "saturday",
   "price": 0.976,
-  "draws": 103,
-  "years": 1.95,
+  "draws": 104,
+  "years": 1.97,
   "sales_model": {
-   "a": 33449380.898501325,
-   "b": 2.0315639905280247,
+   "a": 33345978.068892702,
+   "b": 2.0346134037336414,
    "r2": 0.288
   },
-  "low_div_value_per_line": 0.3104,
+  "low_div_value_per_line": 0.3112,
   "curve": [
    {
     "jackpot": 3000000.0,
-    "sales": 39544073,
-    "per_dollar": 0.395,
-    "set_per_dollar": 0.404
+    "sales": 39449818,
+    "per_dollar": 0.396,
+    "set_per_dollar": 0.406
    },
    {
     "jackpot": 5000000.0,
-    "sales": 43607201,
-    "per_dollar": 0.435,
-    "set_per_dollar": 0.446
+    "sales": 43519045,
+    "per_dollar": 0.436,
+    "set_per_dollar": 0.449
    },
    {
     "jackpot": 8000000.0,
-    "sales": 49701893,
-    "per_dollar": 0.483,
-    "set_per_dollar": 0.498
+    "sales": 49622885,
+    "per_dollar": 0.484,
+    "set_per_dollar": 0.501
    },
    {
     "jackpot": 10000000.0,
-    "sales": 53765021,
-    "per_dollar": 0.508,
-    "set_per_dollar": 0.525
+    "sales": 53692112,
+    "per_dollar": 0.509,
+    "set_per_dollar": 0.528
    },
    {
     "jackpot": 15000000.0,
-    "sales": 63922841,
-    "per_dollar": 0.558,
-    "set_per_dollar": 0.578
+    "sales": 63865179,
+    "per_dollar": 0.559,
+    "set_per_dollar": 0.582
    },
    {
     "jackpot": 20000000.0,
-    "sales": 74080661,
-    "per_dollar": 0.595,
-    "set_per_dollar": 0.618
+    "sales": 74038246,
+    "per_dollar": 0.596,
+    "set_per_dollar": 0.622
    },
    {
     "jackpot": 25000000.0,
-    "sales": 84238481,
-    "per_dollar": 0.622,
-    "set_per_dollar": 0.647
+    "sales": 84211313,
+    "per_dollar": 0.623,
+    "set_per_dollar": 0.651
    },
    {
     "jackpot": 30000000.0,
-    "sales": 94396301,
-    "per_dollar": 0.644,
-    "set_per_dollar": 0.671
+    "sales": 94384380,
+    "per_dollar": 0.645,
+    "set_per_dollar": 0.675
    },
    {
     "jackpot": 40000000.0,
-    "sales": 114711941,
-    "per_dollar": 0.675,
-    "set_per_dollar": 0.704
+    "sales": 114730514,
+    "per_dollar": 0.676,
+    "set_per_dollar": 0.709
    },
    {
     "jackpot": 50000000.0,
-    "sales": 135027580,
-    "per_dollar": 0.697,
-    "set_per_dollar": 0.728
+    "sales": 135076648,
+    "per_dollar": 0.698,
+    "set_per_dollar": 0.732
    },
    {
     "jackpot": 60000000.0,
-    "sales": 155343220,
+    "sales": 155422782,
     "per_dollar": 0.714,
-    "set_per_dollar": 0.746
+    "set_per_dollar": 0.75
    },
    {
     "jackpot": 70000000.0,
-    "sales": 175658860,
-    "per_dollar": 0.726,
-    "set_per_dollar": 0.759
+    "sales": 175768916,
+    "per_dollar": 0.727,
+    "set_per_dollar": 0.764
    },
    {
     "jackpot": 80000000.0,
-    "sales": 195974500,
-    "per_dollar": 0.736,
-    "set_per_dollar": 0.77
+    "sales": 196115050,
+    "per_dollar": 0.737,
+    "set_per_dollar": 0.774
    },
    {
     "jackpot": 100000000.0,
-    "sales": 236605780,
-    "per_dollar": 0.751,
-    "set_per_dollar": 0.786
+    "sales": 236807318,
+    "per_dollar": 0.752,
+    "set_per_dollar": 0.791
    },
    {
     "jackpot": 120000000.0,
-    "sales": 277237060,
+    "sales": 277499587,
     "per_dollar": 0.762,
-    "set_per_dollar": 0.797
+    "set_per_dollar": 0.801
    },
    {
     "jackpot": 150000000.0,
-    "sales": 338183979,
+    "sales": 338537989,
     "per_dollar": 0.773,
-    "set_per_dollar": 0.809
+    "set_per_dollar": 0.813
    },
    {
     "jackpot": 200000000.0,
-    "sales": 439762179,
+    "sales": 440268659,
     "per_dollar": 0.784,
-    "set_per_dollar": 0.821
+    "set_per_dollar": 0.825
    }
   ],
   "curve_best": {
    "jackpot": 200000000.0,
-   "sales": 439762179,
+   "sales": 440268659,
    "per_dollar": 0.784,
-   "set_per_dollar": 0.821
+   "set_per_dollar": 0.825
   },
   "break_even": null,
   "break_even_set": null,
   "sweep": [
    {
     "threshold": 4000000.0,
-    "draws": 103,
+    "draws": 104,
     "per_year": 52.7,
     "per_dollar": 0.481,
     "per_dollar_random_lines": 0.464,
     "spend_per_year": 2571.0,
-    "expected_loss_per_year": 1334.0,
-    "real_net": -2418.0,
-    "real_net_per_year": -1237.0
+    "expected_loss_per_year": 1333.0,
+    "real_net": -3772.85,
+    "real_net_per_year": -1911.0
    },
    {
     "threshold": 6000000.0,
-    "draws": 62,
-    "per_year": 31.7,
+    "draws": 63,
+    "per_year": 31.9,
     "per_dollar": 0.53,
     "per_dollar_random_lines": 0.509,
-    "spend_per_year": 1548.0,
-    "expected_loss_per_year": 728.0,
-    "real_net": -983.45,
-    "real_net_per_year": -503.0
+    "spend_per_year": 1557.0,
+    "expected_loss_per_year": 733.0,
+    "real_net": -2327.55,
+    "real_net_per_year": -1179.0
    },
    {
     "threshold": 10000000.0,
     "draws": 17,
-    "per_year": 8.7,
+    "per_year": 8.6,
     "per_dollar": 0.585,
     "per_dollar_random_lines": 0.558,
-    "spend_per_year": 424.0,
-    "expected_loss_per_year": 176.0,
-    "real_net": -547.95,
-    "real_net_per_year": -280.0
+    "spend_per_year": 420.0,
+    "expected_loss_per_year": 175.0,
+    "real_net": -699.85,
+    "real_net_per_year": -355.0
    },
    {
     "threshold": 12000000.0,
@@ -5101,32 +5102,32 @@
     "per_year": 5.1,
     "per_dollar": 0.616,
     "per_dollar_random_lines": 0.587,
-    "spend_per_year": 250.0,
-    "expected_loss_per_year": 96.0,
-    "real_net": -305.75,
-    "real_net_per_year": -156.0
+    "spend_per_year": 247.0,
+    "expected_loss_per_year": 95.0,
+    "real_net": -377.5,
+    "real_net_per_year": -191.0
    },
    {
     "threshold": 20000000.0,
     "draws": 9,
     "per_year": 4.6,
-    "per_dollar": 0.613,
+    "per_dollar": 0.612,
     "per_dollar_random_lines": 0.583,
-    "spend_per_year": 225.0,
-    "expected_loss_per_year": 87.0,
-    "real_net": -295.15,
-    "real_net_per_year": -151.0
+    "spend_per_year": 222.0,
+    "expected_loss_per_year": 86.0,
+    "real_net": -349.3,
+    "real_net_per_year": -177.0
    },
    {
     "threshold": 30000000.0,
     "draws": 1,
     "per_year": 0.5,
-    "per_dollar": 0.561,
+    "per_dollar": 0.555,
     "per_dollar_random_lines": 0.534,
     "spend_per_year": 25.0,
     "expected_loss_per_year": 11.0,
-    "real_net": -30.6,
-    "real_net_per_year": -16.0
+    "real_net": -39.7,
+    "real_net_per_year": -20.0
    }
   ],
   "recommended": {
@@ -5135,10 +5136,10 @@
    "per_year": 5.1,
    "per_dollar": 0.616,
    "per_dollar_random_lines": 0.587,
-   "spend_per_year": 250.0,
-   "expected_loss_per_year": 96.0,
-   "real_net": -305.75,
-   "real_net_per_year": -156.0
+   "spend_per_year": 247.0,
+   "expected_loss_per_year": 95.0,
+   "real_net": -377.5,
+   "real_net_per_year": -191.0
   }
  },
  "lines_study": {
@@ -5152,7 +5153,7 @@
    {
     "lines": 1,
     "cost_per_draw": 0.98,
-    "per_dollar": 0.956,
+    "per_dollar": 0.963,
     "p_any_prize": 0.0235,
     "p_recoup": 0.0235,
     "p_jackpot": 1.2277380399898834e-07,
@@ -5162,195 +5163,195 @@
     "spend_per_year": 5.0,
     "real_net": 0.69,
     "real_net_per_year": 0.0,
-    "line_popularity": 0.496
+    "line_popularity": 0.492
    },
    {
     "lines": 5,
     "cost_per_draw": 4.88,
-    "per_dollar": 0.757,
-    "p_any_prize": 0.1188,
-    "p_recoup": 0.1188,
+    "per_dollar": 0.781,
+    "p_any_prize": 0.1173,
+    "p_recoup": 0.1173,
     "p_jackpot": 6.138690199949418e-07,
     "jackpot_one_in": 1629012,
-    "expected_loss_per_draw": 1.19,
-    "expected_loss_per_year": 6.0,
+    "expected_loss_per_draw": 1.07,
+    "expected_loss_per_year": 5.0,
     "spend_per_year": 25.0,
     "real_net": -23.4,
     "real_net_per_year": -12.0,
-    "line_popularity": 0.733
+    "line_popularity": 0.688
    },
    {
     "lines": 10,
     "cost_per_draw": 9.76,
-    "per_dollar": 0.694,
-    "p_any_prize": 0.2283,
-    "p_recoup": 0.0545,
+    "per_dollar": 0.698,
+    "p_any_prize": 0.229,
+    "p_recoup": 0.229,
     "p_jackpot": 1.2277380399898835e-06,
     "jackpot_one_in": 814506,
-    "expected_loss_per_draw": 2.99,
+    "expected_loss_per_draw": 2.95,
     "expected_loss_per_year": 15.0,
     "spend_per_year": 50.0,
-    "real_net": -68.65,
-    "real_net_per_year": -35.0,
-    "line_popularity": 0.843
+    "real_net": -77.15,
+    "real_net_per_year": -39.0,
+    "line_popularity": 0.825
    },
    {
     "lines": 15,
     "cost_per_draw": 14.64,
-    "per_dollar": 0.682,
-    "p_any_prize": 0.3292,
-    "p_recoup": 0.0899,
+    "per_dollar": 0.663,
+    "p_any_prize": 0.327,
+    "p_recoup": 0.0877,
     "p_jackpot": 1.841607059984825e-06,
     "jackpot_one_in": 543004,
-    "expected_loss_per_draw": 4.65,
-    "expected_loss_per_year": 24.0,
+    "expected_loss_per_draw": 4.93,
+    "expected_loss_per_year": 25.0,
     "spend_per_year": 75.0,
-    "real_net": -117.7,
-    "real_net_per_year": -60.0,
-    "line_popularity": 0.856
+    "real_net": -97.9,
+    "real_net_per_year": -50.0,
+    "line_popularity": 0.892
    },
    {
     "lines": 20,
     "cost_per_draw": 19.52,
-    "per_dollar": 0.66,
-    "p_any_prize": 0.4238,
-    "p_recoup": 0.0433,
+    "per_dollar": 0.667,
+    "p_any_prize": 0.4192,
+    "p_recoup": 0.0817,
     "p_jackpot": 2.455476079979767e-06,
     "jackpot_one_in": 407253,
-    "expected_loss_per_draw": 6.64,
-    "expected_loss_per_year": 34.0,
+    "expected_loss_per_draw": 6.51,
+    "expected_loss_per_year": 33.0,
     "spend_per_year": 100.0,
-    "real_net": -146.6,
-    "real_net_per_year": -75.0,
-    "line_popularity": 0.897
+    "real_net": -139.0,
+    "real_net_per_year": -71.0,
+    "line_popularity": 0.882
    },
    {
     "lines": 25,
     "cost_per_draw": 24.4,
-    "per_dollar": 0.658,
-    "p_any_prize": 0.5037,
-    "p_recoup": 0.0609,
+    "per_dollar": 0.656,
+    "p_any_prize": 0.5026,
+    "p_recoup": 0.0597,
     "p_jackpot": 3.0693450999747086e-06,
     "jackpot_one_in": 325802,
-    "expected_loss_per_draw": 8.34,
+    "expected_loss_per_draw": 8.39,
     "expected_loss_per_year": 43.0,
     "spend_per_year": 124.0,
-    "real_net": -162.1,
-    "real_net_per_year": -83.0,
-    "line_popularity": 0.904
+    "real_net": -198.85,
+    "real_net_per_year": -101.0,
+    "line_popularity": 0.9
    },
    {
     "lines": 30,
     "cost_per_draw": 29.28,
-    "per_dollar": 0.652,
-    "p_any_prize": 0.5773,
-    "p_recoup": 0.0143,
+    "per_dollar": 0.655,
+    "p_any_prize": 0.5797,
+    "p_recoup": 0.0194,
     "p_jackpot": 3.68321411996965e-06,
     "jackpot_one_in": 271502,
-    "expected_loss_per_draw": 10.18,
-    "expected_loss_per_year": 52.0,
+    "expected_loss_per_draw": 10.1,
+    "expected_loss_per_year": 51.0,
     "spend_per_year": 149.0,
-    "real_net": -227.2,
-    "real_net_per_year": -116.0,
-    "line_popularity": 0.919
+    "real_net": -201.55,
+    "real_net_per_year": -103.0,
+    "line_popularity": 0.917
    },
    {
     "lines": 35,
     "cost_per_draw": 34.16,
-    "per_dollar": 0.644,
-    "p_any_prize": 0.647,
-    "p_recoup": 0.0194,
+    "per_dollar": 0.645,
+    "p_any_prize": 0.6452,
+    "p_recoup": 0.02,
     "p_jackpot": 4.297083139964592e-06,
     "jackpot_one_in": 232716,
-    "expected_loss_per_draw": 12.16,
+    "expected_loss_per_draw": 12.13,
     "expected_loss_per_year": 62.0,
     "spend_per_year": 174.0,
-    "real_net": -277.3,
-    "real_net_per_year": -141.0,
-    "line_popularity": 0.933
+    "real_net": -248.85,
+    "real_net_per_year": -127.0,
+    "line_popularity": 0.935
    },
    {
     "lines": 50,
     "cost_per_draw": 48.8,
-    "per_dollar": 0.634,
-    "p_any_prize": 0.7932,
+    "per_dollar": 0.635,
+    "p_any_prize": 0.7957,
     "p_recoup": 0.0033,
     "p_jackpot": 6.138690199949417e-06,
     "jackpot_one_in": 162901,
-    "expected_loss_per_draw": 17.85,
+    "expected_loss_per_draw": 17.8,
     "expected_loss_per_year": 91.0,
     "spend_per_year": 249.0,
-    "real_net": -305.75,
-    "real_net_per_year": -156.0,
-    "line_popularity": 0.955
+    "real_net": -377.7,
+    "real_net_per_year": -193.0,
+    "line_popularity": 0.95
    },
    {
     "lines": 75,
     "cost_per_draw": 73.2,
-    "per_dollar": 0.629,
-    "p_any_prize": 0.9212,
-    "p_recoup": 0.0021,
+    "per_dollar": 0.628,
+    "p_any_prize": 0.9246,
+    "p_recoup": 0.0017,
     "p_jackpot": 9.208035299924126e-06,
     "jackpot_one_in": 108601,
-    "expected_loss_per_draw": 27.15,
-    "expected_loss_per_year": 138.0,
+    "expected_loss_per_draw": 27.2,
+    "expected_loss_per_year": 139.0,
     "spend_per_year": 373.0,
-    "real_net": -521.7,
-    "real_net_per_year": -266.0,
-    "line_popularity": 0.963
+    "real_net": -458.3,
+    "real_net_per_year": -234.0,
+    "line_popularity": 0.968
    },
    {
     "lines": 100,
     "cost_per_draw": 97.6,
-    "per_dollar": 0.627,
-    "p_any_prize": 0.9714,
-    "p_recoup": 0.0028,
+    "per_dollar": 0.626,
+    "p_any_prize": 0.972,
+    "p_recoup": 0.0025,
     "p_jackpot": 1.2277380399898834e-05,
     "jackpot_one_in": 81451,
-    "expected_loss_per_draw": 36.37,
+    "expected_loss_per_draw": 36.52,
     "expected_loss_per_year": 186.0,
     "spend_per_year": 498.0,
-    "real_net": -754.4,
-    "real_net_per_year": -385.0,
-    "line_popularity": 0.968
+    "real_net": -699.75,
+    "real_net_per_year": -357.0,
+    "line_popularity": 0.972
    }
   ],
   "calibration": [
    {
     "lines": 10,
-    "predicted": 0.2283,
-    "real": 0.215,
+    "predicted": 0.229,
+    "real": 0.2475,
     "draws": 400,
-    "hits": 86,
+    "hits": 99,
     "random_real": 0.2375,
     "random_hits": 95
    },
    {
     "lines": 20,
-    "predicted": 0.4238,
-    "real": 0.4125,
+    "predicted": 0.4192,
+    "real": 0.405,
     "draws": 400,
-    "hits": 165,
-    "random_real": 0.3825,
-    "random_hits": 153
+    "hits": 162,
+    "random_real": 0.38,
+    "random_hits": 152
    },
    {
     "lines": 35,
-    "predicted": 0.647,
-    "real": 0.6775,
+    "predicted": 0.6452,
+    "real": 0.645,
     "draws": 400,
-    "hits": 271,
-    "random_real": 0.53,
-    "random_hits": 212
+    "hits": 258,
+    "random_real": 0.5275,
+    "random_hits": 211
    },
    {
     "lines": 50,
-    "predicted": 0.7932,
+    "predicted": 0.7957,
     "real": 0.785,
     "draws": 400,
     "hits": 314,
-    "random_real": 0.67,
-    "random_hits": 268
+    "random_real": 0.6675,
+    "random_hits": 267
    }
   ]
  },
@@ -5359,11 +5360,11 @@
   "low_div_ev": 0.3224,
   "entries": 36590389.15370174,
   "jackpot": 40000000.0,
-  "set_ratio": 1.0744,
-  "ev_line": 0.721,
+  "set_ratio": 1.0747,
+  "ev_line": 0.7211,
   "per_dollar": 1.545,
   "per_dollar_busy": 0.739,
-  "expected_sales": 114711941,
+  "expected_sales": 114730514,
   "break_even_jackpot": null,
   "rating": "medium",
   "jackpot_source": "lotteryguru.com"
