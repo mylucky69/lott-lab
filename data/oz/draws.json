@@ -46233,7 +46233,8 @@
   ],
   "sources": [
    "national-lottery",
-   "lotteryguru"
+   "lotteryguru",
+   "lotteryextreme"
   ],
   "jackpot": 15000000.0
  },
@@ -46294,8 +46295,32 @@
   ],
   "sources": [
    "national-lottery",
-   "lotteryguru"
+   "lotteryguru",
+   "lotteryextreme"
   ],
   "jackpot": 20000000.0
+ },
+ {
+  "game": "oz",
+  "draw": 1715,
+  "date": "2026-12-29",
+  "main": [
+   6,
+   23,
+   24,
+   31,
+   42,
+   43,
+   45
+  ],
+  "supp": [
+   27,
+   33,
+   38
+  ],
+  "dividends": [],
+  "sources": [
+   "national-lottery"
+  ]
  }
 ]
