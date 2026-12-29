@@ -56,18 +56,14 @@
  },
  "status": {
   "fetch_ok": true,
-  "error": "dividends #1715: https://www.lotteryextreme.com/australia/ozlotto-dividends(2026-12-29): HTTP 404",
+  "error": null,
   "changed": true,
-  "checked_at": "2026-12-29T22:20+11:00",
+  "checked_at": "2026-12-30T06:15+11:00",
   "sources_ok": [
-   "lotteryextreme",
-   "national-lottery",
    "lotteryguru"
   ],
-  "new_draws": [
-   1715
-  ],
-  "last_ok": "2026-12-29T22:20+11:00",
+  "new_draws": [],
+  "last_ok": "2026-12-30T06:15+11:00",
   "history_years": 32
  },
  "config": {
@@ -201,10 +197,48 @@
     33,
     38
    ],
-   "dividends": [],
+   "dividends": [
+    {
+     "div": 1,
+     "winners": 1,
+     "amount": 30000000.0
+    },
+    {
+     "div": 2,
+     "winners": 5,
+     "amount": 66052.45
+    },
+    {
+     "div": 3,
+     "winners": 88,
+     "amount": 4435.35
+    },
+    {
+     "div": 4,
+     "winners": 730,
+     "amount": 411.3
+    },
+    {
+     "div": 5,
+     "winners": 4077,
+     "amount": 58.9
+    },
+    {
+     "div": 6,
+     "winners": 105869,
+     "amount": 28.1
+    },
+    {
+     "div": 7,
+     "winners": 283700,
+     "amount": 16.85
+    }
+   ],
    "sources": [
-    "national-lottery"
-   ]
+    "national-lottery",
+    "lotteryguru"
+   ],
+   "jackpot": 30000000.0
   },
   {
    "game": "oz",
