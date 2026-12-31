@@ -1,0 +1,104 @@
+{
+ "game": "powerball",
+ "draw": 1599,
+ "date": "2027-01-07",
+ "lock_at": "2027-01-06T17:00:00+11:00",
+ "jackpot": null,
+ "play": null,
+ "play_reason": "Chưa có thông tin jackpot",
+ "min_jackpot": 50000000.0,
+ "status": "preview",
+ "strategy": "balanced",
+ "strategy_label": "Phủ đều + tránh bộ số phổ biến (khuyến nghị)",
+ "based_on": 1598,
+ "generated_at": "2027-01-01T04:33:58+11:00",
+ "locked_at": null,
+ "lines": [
+  {
+   "main": [
+    1,
+    5,
+    6,
+    9,
+    21,
+    22,
+    35
+   ],
+   "pb": 14
+  },
+  {
+   "main": [
+    2,
+    3,
+    4,
+    14,
+    15,
+    19,
+    20
+   ],
+   "pb": 4
+  },
+  {
+   "main": [
+    6,
+    24,
+    25,
+    26,
+    28,
+    29,
+    32
+   ],
+   "pb": 16
+  },
+  {
+   "main": [
+    10,
+    17,
+    18,
+    23,
+    27,
+    32,
+    34
+   ],
+   "pb": 18
+  },
+  {
+   "main": [
+    12,
+    16,
+    30,
+    31,
+    33,
+    34,
+    35
+   ],
+   "pb": 17
+  }
+ ],
+ "rules": 5,
+ "lines_key": "auto|{'max_expected_loss_per_draw': 12, 'min': 5, 'max': 50, 'target_p_any': 0.5, 'goal': 'p_any'}|None",
+ "lines_plan": {
+  "mode": "auto",
+  "lines": 5,
+  "reason": "Chưa có jackpot hoặc mô hình, dùng số dòng tối thiểu"
+ },
+ "simulation": {
+  "draws": 20000,
+  "p_any": 0.11185,
+  "mean_prizes": 0.11195,
+  "p_any_independent": 0.10863003608244115,
+  "mean_prizes_theory": 0.11368339301541226
+ },
+ "prize_stats": {
+  "p_any": 0.1147,
+  "p_recoup": 0.1147,
+  "mean_return": 2.956
+ },
+ "simulation_random": {
+  "draws": 20000,
+  "p_any": 0.0878,
+  "mean_prizes": 0.1157,
+  "p_any_independent": 0.10863003608244115,
+  "mean_prizes_theory": 0.11368339301541226
+ }
+}

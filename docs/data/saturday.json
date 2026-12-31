@@ -52,10 +52,10 @@
   "fetch_ok": true,
   "error": null,
   "changed": false,
-  "checked_at": "2026-12-31T20:36+11:00",
+  "checked_at": "2027-01-01T04:33+11:00",
   "new_draws": [],
-  "last_ok": "2026-12-31T20:36+11:00",
-  "history_years": 41
+  "last_ok": "2027-01-01T04:33+11:00",
+  "history_years": 43
  },
  "config": {
   "lines": "auto",
