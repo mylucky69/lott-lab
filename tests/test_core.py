@@ -196,3 +196,22 @@ def test_lotteryguru_results_parser():
     assert len(rows) == 10 and all(valid_draw(GAMES["oz"], {**r, "draw": 0}) for r in rows)
     assert rows[0]["date"] == "2026-10-27" and rows[0]["main"] == [8, 13, 21, 34, 36, 40, 42]
     assert rows[0]["supp"] == [10, 15, 27]
+
+
+
+def test_prize_filled_in_when_dividends_arrive_later(env):
+    root, cli, store = env
+    from lottlab.games import GAMES
+    oz = GAMES["oz"]
+    d = {"game": "oz", "draw": 5, "date": "2026-01-06", "main": [1, 2, 3, 4, 5, 6, 7], "supp": [8, 9, 10],
+         "dividends": [], "source": "t"}
+    store.merge_draws(oz, [d])
+    store.save_pick(oz, {"draw": 5, "date": "2026-01-06", "status": "locked", "lock_at": "2026-01-05T17:00:00+11:00",
+                         "lines": [{"main": [1, 2, 3, 4, 20, 21, 22]}, {"main": [1, 2, 3, 8, 30, 31, 32]}]})
+    cli.settle(oz, store.load_draws(oz))
+    p = store.load_pick(oz, 5)
+    assert p["divisions"] == {"6": 1, "7": 1} and p["prize"] == 0 and not p["dividends_known"]
+    store.set_dividends(oz, 5, [{"div": 6, "winners": 1, "amount": 26.5}, {"div": 7, "winners": 1, "amount": 16.0}])
+    cli.settle(oz, store.load_draws(oz))
+    p = store.load_pick(oz, 5)
+    assert p["prize"] == 42.5 and p["dividends_known"]

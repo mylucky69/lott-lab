@@ -133,9 +133,18 @@ def settle(game: Game, draws: list[dict]) -> None:
     by_num = {d["draw"]: d for d in draws}
     by_date = {d["date"]: d for d in draws}
     for p in all_picks(game):
-        if p.get("status") == "settled":
-            continue
         d = by_num.get(p["draw"]) or by_date.get(p["date"])
+        if p.get("status") in ("settled", "expired"):
+            # prize tables are often published after the numbers: fill the prize in later
+            if p.get("dividends_known") or not d or not d.get("dividends"):
+                continue
+            amounts = {x["div"]: x.get("amount") for x in d["dividends"]}
+            p["prize"] = round(sum(float(amounts.get(int(k)) or 0) * v
+                                   for k, v in (p.get("divisions") or {}).items()), 2)
+            p["dividends_known"] = True
+            save_pick(game, p)
+            log(f"  prize filled in for {game.name} #{p['draw']}: ${p['prize']}")
+            continue
         if not d:
             continue
         amounts = {x["div"]: x.get("amount") for x in d.get("dividends", [])}

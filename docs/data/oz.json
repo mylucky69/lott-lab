@@ -1112,7 +1112,7 @@
    "date": "2026-12-29",
    "status": "settled",
    "divisions": {},
-   "prize": 0.0,
+   "prize": 0,
    "best": 2,
    "result": {
     "draw": 1715,
@@ -1132,7 +1132,7 @@
      38
     ]
    },
-   "dividends_known": false,
+   "dividends_known": true,
    "lines": [
     {
      "main": [
@@ -2449,7 +2449,7 @@
    "date": "2026-11-24",
    "status": "settled",
    "divisions": {},
-   "prize": 0.0,
+   "prize": 0,
    "best": 2,
    "result": {
     "draw": 1710,
@@ -2469,7 +2469,7 @@
      33
     ]
    },
-   "dividends_known": false,
+   "dividends_known": true,
    "lines": [
     {
      "main": [

@@ -1791,7 +1791,7 @@
    "divisions": {
     "9": 1
    },
-   "prize": 0.0,
+   "prize": 14.05,
    "best": 3,
    "result": {
     "draw": 1596,
@@ -1809,7 +1809,7 @@
      6
     ]
    },
-   "dividends_known": false,
+   "dividends_known": true,
    "lines": [
     {
      "main": [
@@ -2735,7 +2735,7 @@
    "divisions": {
     "8": 1
    },
-   "prize": 0.0,
+   "prize": 24.65,
    "best": 3,
    "result": {
     "draw": 1593,
@@ -2753,7 +2753,7 @@
      8
     ]
    },
-   "dividends_known": false,
+   "dividends_known": true,
    "lines": [
     {
      "main": [
@@ -3453,7 +3453,7 @@
    "date": "2026-11-12",
    "status": "settled",
    "divisions": {},
-   "prize": 0.0,
+   "prize": 0,
    "best": 4,
    "result": {
     "draw": 1591,
@@ -3471,7 +3471,7 @@
      2
     ]
    },
-   "dividends_known": false,
+   "dividends_known": true,
    "lines": [
     {
      "main": [
@@ -3994,10 +3994,10 @@
   "expected_hit_draws": 2.87,
   "random_hit_draws": 2.54,
   "with_expectation": 9,
-  "prize": 107.8,
+  "prize": 146.5,
   "prize_lines": 4,
   "cost": 204.36,
-  "net": -96.56,
+  "net": -57.86,
   "played": {
    "draws": 3,
    "lines": 60,
@@ -4005,10 +4005,10 @@
    "expected_hit_draws": 1.29,
    "random_hit_draws": 1.12,
    "with_expectation": 3,
-   "prize": 0,
+   "prize": 24.65,
    "prize_lines": 1,
    "cost": 94.32,
-   "net": -94.32
+   "net": -69.67
   }
  },
  "stats": {
